@@ -1,0 +1,93 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Subscribe Section
+   ───────────────────────────────────────────────────────────────── */
+
+.subscribe {
+  padding-block: 80px;
+  padding-inline: var(--grid-margin);
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.subscribe__inner {
+  max-width: 560px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.subscribe__title {
+  font-size: clamp(24px, 2vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.subscribe__text {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.subscribe__form {
+  display: flex;
+  gap: 0;
+  border: 2px solid var(--color-black);
+}
+
+.subscribe__input {
+  flex: 1;
+  padding: 14px 20px;
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--color-text);
+  min-width: 0;
+}
+
+.subscribe__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.subscribe__submit {
+  padding: 14px 28px;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s;
+}
+
+.subscribe__submit:hover {
+  background-color: #222;
+}
+
+.subscribe__note {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.subscribe__success {
+  display: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-success);
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+
+@media (max-width: 699px) {
+  .subscribe__form {
+    flex-direction: column;
+  }
+
+  .subscribe__submit {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Senior Frontend Developer — Monobank. Гібрид, Київ. $4 000 – $6 000." />
+    <title>Senior Frontend Developer — Monobank | WorkHard</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/pages/vacancy.css" />
+  </head>
+  <body>
+
+    <header class="site-header">
+      <div class="header__inner">
+        <div class="header__logo">
+          <a href="index.html" class="header__logo-link">Work Hard</a>
+        </div>
+        <nav class="header__nav" aria-label="Навігація">
+          <ul class="header__nav-list">
+            <li class="header__nav-item"><a class="header__nav-link" href="vacancies.html">Вакансії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="companies.html">Компанії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Поради</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="for-employers.html">Роботодавцям</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="header__action-btn" aria-label="Сповіщення">
+            <img src="assets/icons/icon_Bell.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+          <div class="header__profile-wrap" id="profile-wrap">
+            <button class="header__action-btn header__action-btn--profile"
+                    id="profile-dropdown-trigger"
+                    aria-label="Профіль"
+                    aria-expanded="false"
+                    aria-controls="profile-dropdown">
+              <img src="assets/icons/icon_User%20Circle.svg" width="44" height="44" alt="" aria-hidden="true">
+            </button>
+            <div class="header__profile-dropdown" id="profile-dropdown" hidden role="menu">
+              <a class="header__dropdown-item" href="profile.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Особистий кабінет
+              </a>
+              <a class="header__dropdown-item" href="employer.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="6" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5 6V4a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Кабінет роботодавця
+              </a>
+              <div class="header__dropdown-divider" role="separator"></div>
+              <button class="header__dropdown-item header__dropdown-item--danger" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2H3a1 1 0 00-1 1v10a1 1 0 001 1h3M10 11l3-3-3-3M13 8H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Вийти
+              </button>
+            </div>
+          </div>
+          <button class="header__action-btn header__action-btn--burger" id="header-burger"
+                  aria-label="Меню" aria-expanded="false" aria-controls="header-menu">
+            <img src="assets/icons/icon_Menu.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+        </div>
+      </div>
+      <div class="header__divider" role="separator"></div>
+      <nav class="header__menu" id="header-menu" aria-label="Мобільна навігація" hidden>
+        <ul class="header__menu-list">
+          <li class="header__menu-item"><a class="header__menu-link" href="vacancies.html">Вакансії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="companies.html">Компанії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Поради</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="for-employers.html">Роботодавцям</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="site-main">
+      <div class="vacancy-page">
+        <div class="vacancy-page__inner">
+
+          <!-- ── Main column ── -->
+          <div class="vacancy-page__main">
+
+            <!-- Top block -->
+            <div class="vacancy-top">
+              <div>
+                <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px;">
+                  <span class="tag tag--hot">Гаряча</span>
+                  <span class="tag">Активна ще 14 днів</span>
+                </div>
+                <h1 class="vacancy-top__title">Senior Frontend Developer</h1>
+              </div>
+              <div class="vacancy-top__company">
+                <a href="company.html" style="font-weight:700; font-size:18px; text-decoration:none; color:inherit;">Monobank</a>
+                <span class="verified"><span class="verified__icon">✓</span> Верифікована</span>
+              </div>
+              <div class="vacancy-top__meta">
+                <span>📍 Київ</span>
+                <span>💼 Гібрид</span>
+                <span>📋 B2B / ФОП</span>
+                <span>⭐ Senior</span>
+                <span>👁 342 перегляди</span>
+                <span>📨 <a href="#" style="color:inherit;">58 відгуків</a></span>
+                <span>📅 Опубліковано сьогодні</span>
+              </div>
+              <div class="vacancy-top__salary">$4 000 – $6 000 / місяць</div>
+              <div class="vacancy-top__actions">
+                <button class="btn btn--primary btn--lg">Відгукнутися</button>
+                <button class="btn btn--secondary">Швидкий відгук</button>
+                <button class="btn btn--secondary btn--icon" aria-label="Зберегти вакансію">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                </button>
+                <button class="btn btn--ghost" style="color:var(--color-danger)">🚩 Поскаржитись</button>
+              </div>
+            </div>
+
+            <!-- AI match for candidate -->
+            <div class="ai-match">
+              <p class="ai-match__label">AI Match</p>
+              <p class="ai-match__score">87%</p>
+              <p style="font-size:14px; color:var(--color-text-muted);">Ваш профіль добре відповідає цій вакансії. Є кілька пунктів для покращення.</p>
+              <div class="ai-match__actions">
+                <button class="btn btn--secondary btn--sm">Покращити резюме</button>
+                <button class="btn btn--ghost btn--sm">Згенерувати супровідний лист</button>
+              </div>
+            </div>
+
+            <!-- Work conditions -->
+            <div class="vacancy-section">
+              <h2 class="vacancy-section__title">Умови роботи</h2>
+              <div class="vacancy-section__tags">
+                <span class="tag">🏢 Гібридна робота</span>
+                <span class="tag">⚡ Офіс з генератором</span>
+                <span class="tag">🛡 Наявність укриття</span>
+                <span class="tag">💻 Обладнання надається</span>
+                <span class="tag">🕐 Гнучкий графік</span>
+              </div>
+            </div>
+
+            <!-- Technologies -->
+            <div class="vacancy-section">
+              <h2 class="vacancy-section__title">Технології</h2>
+              <div class="vacancy-section__tech-group">
+                <p class="vacancy-section__tech-label">Must Have</p>
+                <div class="vacancy-section__tags">
+                  <span class="tag">React</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Redux</span>
+                  <span class="tag">REST API</span>
+                  <span class="tag">Git</span>
+                </div>
+              </div>
+              <div class="vacancy-section__tech-group">
+                <p class="vacancy-section__tech-label">Nice to Have</p>
+                <div class="vacancy-section__tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">GraphQL</span>
+                  <span class="tag">Jest</span>
+                  <span class="tag">Docker</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Duties -->
+            <div class="vacancy-section">
+              <h2 class="vacancy-section__title">Обов'язки</h2>
+              <ul class="vacancy-section__list">
+                <li>Розробка та підтримка складних UI-компонентів на React + TypeScript</li>
+                <li>Участь у code review та менторинг junior-розробників</li>
+                <li>Розробка архітектурних рішень для фронтенд-частини продукту</li>
+                <li>Тісна взаємодія з дизайнерами, бекенд-командою та продакт-менеджерами</li>
+                <li>Оптимізація продуктивності та покриття тестами</li>
+              </ul>
+            </div>
+
+            <!-- Benefits -->
+            <div class="vacancy-section">
+              <h2 class="vacancy-section__title">Бенефіти</h2>
+              <ul class="vacancy-section__list">
+                <li>Конкурентна зарплата в USD, щоквартальний перегляд</li>
+                <li>20 днів оплачуваної відпустки + лікарняні</li>
+                <li>Медичне страхування</li>
+                <li>Бюджет на навчання та конференції</li>
+                <li>Корпоративна бібліотека та підписки на профільні платформи</li>
+              </ul>
+            </div>
+
+            <!-- Similar vacancies -->
+            <div class="vacancy-section">
+              <h2 class="vacancy-section__title">Схожі вакансії</h2>
+              <div style="display:flex; flex-direction:column; gap:12px;">
+                <article class="vacancy-card">
+                  <h3 class="vacancy-card__title"><a href="vacancy.html">Middle Frontend Developer</a></h3>
+                  <div class="vacancy-card__company">
+                    <a class="vacancy-card__company-link" href="company.html">Grammarly</a>
+                  </div>
+                  <div class="vacancy-card__meta">
+                    <span>Київ · Гібрид</span>
+                    <span class="vacancy-card__salary">$2 500 – 3 500</span>
+                    <span style="color:var(--color-accent); font-weight:600;">76% Match</span>
+                  </div>
+                </article>
+                <article class="vacancy-card">
+                  <h3 class="vacancy-card__title"><a href="vacancy.html">Lead Frontend Engineer</a></h3>
+                  <div class="vacancy-card__company">
+                    <a class="vacancy-card__company-link" href="company.html">EPAM Ukraine</a>
+                  </div>
+                  <div class="vacancy-card__meta">
+                    <span>Віддалено</span>
+                    <span class="vacancy-card__salary">$6 000 – 9 000</span>
+                    <span style="color:var(--color-accent); font-weight:600;">71% Match</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+          </div><!-- /main -->
+
+          <!-- ── Sidebar ── -->
+          <aside class="vacancy-page__sidebar">
+
+            <div class="company-sidebar">
+              <div class="company-sidebar__logo">MB</div>
+              <div class="company-sidebar__name">
+                Monobank
+                <span class="verified"><span class="verified__icon">✓</span></span>
+              </div>
+              <div class="company-sidebar__meta">
+                <span>🏭 Фінтех / Банкінг</span>
+                <span>👥 1 000–5 000 співробітників</span>
+                <span>📅 Заснована 2017</span>
+                <span>🌍 Україна</span>
+              </div>
+              <div class="company-sidebar__rating">
+                ⭐ 4.7 <span style="font-size:14px; font-weight:400; color:var(--color-text-muted)">(124 відгуки)</span>
+              </div>
+              <a class="btn btn--secondary" href="company.html" style="width:100%; justify-content:center;">Профіль компанії</a>
+              <button class="btn btn--ghost" style="width:100%; justify-content:center;"
+                      data-review-trigger="interview">Залишити відгук</button>
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h3 class="footer__heading">Про WorkHard</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="about.html">Про платформу</a></li>
+            <li><a class="footer__link" href="for-employers.html">Для роботодавців</a></li>
+            <li><a class="footer__link" href="for-candidates.html">Для кандидатів</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Підтримка</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="support.html">Техпідтримка</a></li>
+            <li><a class="footer__link" href="faq.html">Найчастіші питання</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Легально</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="privacy.html">Політика конфіденційності</a></li>
+            <li><a class="footer__link" href="terms.html">Умови користування</a></li>
+            <li><a class="footer__link" href="posting-rules.html">Правила розміщення</a></li>
+          </ul>
+        </div>
+        <div class="footer__bottom">
+          <a href="index.html" class="footer__logo">Work Hard</a>
+          <p class="footer__copy">&copy; 2024 WorkHard. Усі права захищені.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ════════════════════════════════════════════════════════
+         REVIEW MODAL
+         ════════════════════════════════════════════════════════ -->
+
+    <div class="review-overlay" id="review-overlay" aria-hidden="true"></div>
+
+    <div class="review-modal" id="review-modal" role="dialog"
+         aria-modal="true" aria-labelledby="review-modal-title" hidden>
+
+      <div class="review-modal__header">
+        <div class="review-modal__top">
+          <h2 class="review-modal__title" id="review-modal-title">Залишити відгук</h2>
+          <button class="review-modal__close" id="review-modal-close" aria-label="Закрити">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="review-type-tabs" role="tablist" aria-label="Тип відгуку">
+          <button class="review-type-tab" role="tab" aria-selected="false"
+                  data-review-type="company">Про компанію</button>
+          <button class="review-type-tab review-type-tab--active" role="tab" aria-selected="true"
+                  data-review-type="interview">Про співбесіду</button>
+        </div>
+      </div>
+
+      <div class="review-modal__body">
+
+        <!-- ── FORM: Company Review ── -->
+        <form class="review-form" id="review-form-company" novalidate hidden>
+
+          <div class="review-field-row">
+            <div class="review-field">
+              <label class="review-field__label" for="vc-nick">Нік <span>*</span></label>
+              <input class="review-field__input" id="vc-nick" name="nick" type="text"
+                     placeholder="Ваш псевдонім" maxlength="60" required autocomplete="off" />
+            </div>
+            <div class="review-field">
+              <label class="review-field__label" for="vc-position">Посада</label>
+              <input class="review-field__input" id="vc-position" name="position" type="text"
+                     placeholder="Наприклад: Frontend Developer" maxlength="80" autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="review-field">
+            <label class="review-field__label">Оцінка компанії <span>*</span></label>
+            <div class="star-rating" role="group" aria-label="Виберіть оцінку">
+              <button type="button" class="star-rating__star" aria-label="1 зірка" tabindex="0">★</button>
+              <button type="button" class="star-rating__star" aria-label="2 зірки" tabindex="-1">★</button>
+              <button type="button" class="star-rating__star" aria-label="3 зірки" tabindex="-1">★</button>
+              <button type="button" class="star-rating__star" aria-label="4 зірки" tabindex="-1">★</button>
+              <button type="button" class="star-rating__star" aria-label="5 зірок" tabindex="-1">★</button>
+              <input class="star-rating__input" type="hidden" name="rating" />
+              <span class="star-rating__text"></span>
+            </div>
+          </div>
+
+          <div class="review-field-row">
+            <div class="review-field">
+              <label class="review-field__label" for="vc-sentiment">Тип відгуку <span>*</span></label>
+              <select class="review-field__select" id="vc-sentiment" name="sentiment" required>
+                <option value="">Оберіть тип</option>
+                <option value="positive">Позитивний</option>
+                <option value="neutral">Нейтральний</option>
+                <option value="negative">Негативний</option>
+              </select>
+            </div>
+            <div class="review-field">
+              <label class="review-field__label" for="vc-status">Ваш статус <span>*</span></label>
+              <select class="review-field__select" id="vc-status" name="status" required>
+                <option value="">Оберіть статус</option>
+                <option value="working">Працюю</option>
+                <option value="worked">Працював(-ла)</option>
+                <option value="candidate">Кандидат</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="review-field">
+            <label class="review-field__label" for="vc-text">Текст відгуку <span>*</span></label>
+            <textarea class="review-field__textarea" id="vc-text" name="text"
+                      placeholder="Розкажіть про досвід роботи: культура, менеджмент, баланс, можливості для росту..."
+                      maxlength="5000" required data-charcount="vc-char-count"></textarea>
+            <div class="review-char-counter" id="vc-char-count">0 / 5000</div>
+            <span class="review-field__error" data-error="text">Мінімум 20 символів</span>
+          </div>
+
+          <div class="review-terms">
+            <input class="review-terms__checkbox" type="checkbox" id="vc-terms" name="terms" required />
+            <label class="review-terms__label" for="vc-terms">
+              Я приймаю <a href="posting-rules.html" target="_blank">правила платформи</a> та підтверджую, що відгук є достовірним
+            </label>
+          </div>
+
+          <button class="btn btn--primary" type="button"
+                  data-review-submit style="width:100%; margin-top:4px;" disabled>
+            Опублікувати
+          </button>
+
+        </form><!-- /review-form-company -->
+
+        <!-- ── FORM: Interview Review ── -->
+        <form class="review-form" id="review-form-interview" novalidate>
+
+          <div class="review-field-row">
+            <div class="review-field">
+              <label class="review-field__label" for="vi-nick">Нік <span>*</span></label>
+              <input class="review-field__input" id="vi-nick" name="nick" type="text"
+                     placeholder="Ваш псевдонім" maxlength="60" required autocomplete="off" />
+            </div>
+            <div class="review-field">
+              <label class="review-field__label" for="vi-position">Посада (на яку претендували)</label>
+              <input class="review-field__input" id="vi-position" name="position" type="text"
+                     placeholder="Наприклад: Frontend Developer" maxlength="80" autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="review-field">
+            <label class="review-field__label">Оцінка процесу <span>*</span></label>
+            <div class="star-rating" role="group" aria-label="Виберіть оцінку процесу">
+              <button type="button" class="star-rating__star" aria-label="1 зірка" tabindex="0">★</button>
+              <button type="button" class="star-rating__star" aria-label="2 зірки" tabindex="-1">★</button>
+              <button type="button" class="star-rating__star" aria-label="3 зірки" tabindex="-1">★</button>
+              <button type="button" class="star-rating__star" aria-label="4 зірки" tabindex="-1">★</button>
+              <button type="button" class="star-rating__star" aria-label="5 зірок" tabindex="-1">★</button>
+              <input class="star-rating__input" type="hidden" name="rating" />
+              <span class="star-rating__text"></span>
+            </div>
+          </div>
+
+          <div class="review-field-row">
+            <div class="review-field">
+              <label class="review-field__label" for="vi-difficulty">Складність <span>*</span></label>
+              <select class="review-field__select" id="vi-difficulty" name="difficulty" required>
+                <option value="">Оберіть</option>
+                <option value="Легка">Легка</option>
+                <option value="Середня">Середня</option>
+                <option value="Складна">Складна</option>
+              </select>
+            </div>
+            <div class="review-field">
+              <label class="review-field__label" for="vi-result">Результат <span>*</span></label>
+              <select class="review-field__select" id="vi-result" name="result" required>
+                <option value="">Оберіть</option>
+                <option value="Оффер">Отримав(-ла) оффер</option>
+                <option value="Відмова">Отримав(-ла) відмову</option>
+                <option value="Очікую">Очікую відповідь</option>
+                <option value="Відмовився">Відмовився(-лась) сам(-а)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="review-field">
+            <label class="review-field__label" for="vi-text">Розкажіть про процес <span>*</span></label>
+            <textarea class="review-field__textarea" id="vi-text" name="text"
+                      placeholder="Скільки етапів? Які питання задавали? Чи відчували себе комфортно?.."
+                      maxlength="5000" required data-charcount="vi-char-count"></textarea>
+            <div class="review-char-counter" id="vi-char-count">0 / 5000</div>
+            <span class="review-field__error" data-error="text">Мінімум 20 символів</span>
+          </div>
+
+          <div class="review-terms">
+            <input class="review-terms__checkbox" type="checkbox" id="vi-terms" name="terms" required />
+            <label class="review-terms__label" for="vi-terms">
+              Я приймаю <a href="posting-rules.html" target="_blank">правила платформи</a> та підтверджую, що відгук є достовірним
+            </label>
+          </div>
+
+          <button class="btn btn--primary" type="button"
+                  data-review-submit style="width:100%; margin-top:4px;" disabled>
+            Опублікувати
+          </button>
+
+        </form><!-- /review-form-interview -->
+
+      </div><!-- /review-modal__body -->
+
+    </div><!-- /review-modal -->
+
+    <!-- Toast -->
+    <div class="review-toast" id="review-toast" hidden role="status" aria-live="polite">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <circle cx="9" cy="9" r="8" stroke="white" stroke-width="1.5"/>
+        <path d="M5.5 9l2.5 2.5L13 6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="review-toast__text">Відгук опубліковано. Дякуємо!</span>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         AUTH MODAL
+         ════════════════════════════════════════════════════════ -->
+
+    <div class="auth-overlay" id="auth-overlay" aria-hidden="true"></div>
+
+    <div class="auth-modal" id="auth-modal" role="dialog"
+         aria-modal="true" aria-labelledby="auth-modal-title" hidden>
+
+      <div class="auth-modal__header">
+        <div class="auth-modal__top">
+          <h2 class="auth-modal__title" id="auth-modal-title">Увійти</h2>
+          <button class="auth-modal__close" id="auth-modal-close" aria-label="Закрити">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="auth-hint" id="auth-hint">
+          <span class="auth-hint__icon" aria-hidden="true">ℹ</span>
+          Щоб залишити відгук, необхідно авторизуватися або продовжити як гість.
+        </div>
+
+        <div class="auth-tabs" role="tablist">
+          <button class="auth-tab auth-tab--active" role="tab" data-auth-tab="login">Увійти</button>
+          <button class="auth-tab" role="tab" data-auth-tab="register">Зареєструватися</button>
+        </div>
+      </div>
+
+      <div class="auth-modal__body">
+
+        <!-- Login form -->
+        <form class="auth-form" id="auth-form-login" novalidate>
+          <div class="auth-error"></div>
+          <div class="auth-field">
+            <label class="auth-field__label" for="auth-email">Email</label>
+            <input class="auth-field__input" id="auth-email" name="email" type="email"
+                   placeholder="your@email.com" autocomplete="email" />
+          </div>
+          <div class="auth-field">
+            <label class="auth-field__label" for="auth-password">Пароль</label>
+            <input class="auth-field__input" id="auth-password" name="password" type="password"
+                   placeholder="••••••••" autocomplete="current-password" />
+          </div>
+          <a href="#" class="auth-forgot">Забули пароль?</a>
+          <button class="btn btn--primary" type="button" data-auth-submit style="width:100%">Увійти</button>
+          <div class="auth-divider">або</div>
+          <a href="#" class="auth-guest-link" id="auth-guest-link">Продовжити без реєстрації</a>
+        </form>
+
+        <!-- Register form -->
+        <form class="auth-form" id="auth-form-register" novalidate hidden>
+          <div class="auth-error"></div>
+          <div class="auth-field">
+            <label class="auth-field__label" for="reg-name">Ім'я</label>
+            <input class="auth-field__input" id="reg-name" name="name" type="text"
+                   placeholder="Ваше ім'я" autocomplete="name" />
+          </div>
+          <div class="auth-field">
+            <label class="auth-field__label" for="reg-email">Email</label>
+            <input class="auth-field__input" id="reg-email" name="email" type="email"
+                   placeholder="your@email.com" autocomplete="email" />
+          </div>
+          <div class="auth-field">
+            <label class="auth-field__label" for="reg-password">Пароль</label>
+            <input class="auth-field__input" id="reg-password" name="password" type="password"
+                   placeholder="Мін. 6 символів" autocomplete="new-password" />
+          </div>
+          <button class="btn btn--primary" type="button" data-auth-submit style="width:100%">Зареєструватися</button>
+          <div class="auth-divider">або</div>
+          <a href="#" class="auth-guest-link">Продовжити без реєстрації</a>
+        </form>
+
+      </div>
+
+    </div><!-- /auth-modal -->
+
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true">
+      <div class="grid-overlay__inner">
+        <div class="grid-overlay__col"><span class="grid-overlay__num">1</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">2</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">3</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">4</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">5</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">6</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">7</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">8</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">9</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">10</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">11</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">12</span></div>
+      </div>
+    </div>
+    <button class="grid-toggle" id="grid-toggle" aria-label="Toggle grid overlay" aria-pressed="false" title="Toggle grid (G)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1"  y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="6.25" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="11.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+      </svg>
+    </button>
+
+    <script src="scripts/components/grid-overlay.js"></script>
+    <script src="scripts/components/header.js"></script>
+    <script src="scripts/components/profile-dropdown.js"></script>
+    <script src="scripts/components/auth-modal.js"></script>
+    <script src="scripts/components/review-modal.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,109 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Search Bar
+   ───────────────────────────────────────────────────────────────── */
+
+.search-bar {
+  display: flex;
+  align-items: stretch;
+  border: 2px solid var(--color-black);
+  background-color: var(--color-white);
+}
+
+.search-bar__field {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border-right: 1px solid var(--color-border);
+}
+
+.search-bar__field + .search-bar__field {
+  border-left: none;
+}
+
+.search-bar__input {
+  width: 100%;
+  padding: 16px 20px;
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  color: var(--color-text);
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.search-bar__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.search-bar__input--location {
+  border-right: 1px solid var(--color-border);
+}
+
+.search-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-shrink: 0;
+}
+
+.search-bar__btn-search {
+  padding: 16px 32px;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  border: none;
+  transition: background-color 0.15s;
+}
+
+.search-bar__btn-search:hover {
+  background-color: #222;
+}
+
+.search-bar__btn-filter {
+  padding: 16px 20px;
+  background: transparent;
+  border-left: 1px solid var(--color-border);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-family-base);
+  font-size: 14px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  transition: color 0.15s;
+}
+
+.search-bar__btn-filter:hover {
+  color: var(--color-black);
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+
+@media (max-width: 699px) {
+  .search-bar {
+    flex-direction: column;
+  }
+
+  .search-bar__field {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .search-bar__actions {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .search-bar__btn-search {
+    flex: 1;
+    padding: 14px;
+  }
+
+  .search-bar__btn-filter {
+    padding: 14px;
+  }
+}

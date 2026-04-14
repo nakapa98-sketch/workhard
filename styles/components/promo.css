@@ -1,0 +1,92 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Promo / Platform Updates Block
+   ───────────────────────────────────────────────────────────────── */
+
+.promo {
+  padding-block: 64px;
+  padding-inline: var(--grid-margin);
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.promo__inner {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), 1fr);
+  column-gap: var(--grid-gutter);
+  align-items: center;
+  row-gap: 32px;
+}
+
+.promo__label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.6;
+  margin-bottom: 12px;
+}
+
+.promo__title {
+  font-size: clamp(24px, 2.5vw, 40px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.promo__text {
+  font-size: 16px;
+  opacity: 0.75;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.promo__content {
+  grid-column: 1 / -1;
+}
+
+.promo__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.promo__actions .btn--secondary {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: var(--color-white);
+}
+
+.promo__actions .btn--secondary:hover {
+  background-color: var(--color-white);
+  color: var(--color-black);
+  border-color: var(--color-white);
+}
+
+.promo__actions .btn--primary {
+  background-color: var(--color-white);
+  color: var(--color-black);
+  border-color: var(--color-white);
+}
+
+.promo__actions .btn--primary:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-surface);
+}
+
+@media (min-width: 1200px) {
+  .promo__content {
+    grid-column: 1 / 8;
+  }
+
+  .promo__actions {
+    grid-column: 9 / 13;
+    justify-content: flex-end;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .promo__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

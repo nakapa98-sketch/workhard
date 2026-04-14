@@ -1,0 +1,50 @@
+/* ─────────────────────────────────────────────────────────────────
+   GRID & LAYOUT
+   Container, grid helpers, and responsive media queries.
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── Container ───────────────────────────────────────────────────*/
+
+.container {
+  width: 100%;
+  margin-inline: auto;
+  /* padding-inline : var(--container-padding); */
+  /* max-width      : var(--container-max-width); */
+}
+
+/* ── Breakpoints ─────────────────────────────────────────────────
+   Mobile-first: base styles → override up.
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── base → 699px — Mobile (design ref: 375px) ──────────────── */
+/*   Columns : 3  │  Margin : 20px  │  Gutter : 20px           */
+@media (min-width: 375px) {
+
+}
+
+/* ── 700px — switch to 6 col (design ref: 1024px) ───────────── */
+/*   Columns : 6  │  Margin : 60px  │  Gutter : 20px           */
+/*   Fluid: shrinks naturally from 1200px → 700px               */
+@media (min-width: 700px) {
+
+}
+
+/* ── 1200px — switch to 12 col (design ref: 1440px) ─────────── */
+/*   Columns : 12 │  Margin : 60px → 120px (fluid) │ Gutter: 20px */
+/*   Fluid: margin scales via clamp() from 1440px → 1920px      */
+@media (min-width: 1200px) {
+
+}
+
+/* ── 1440px — fluid margin begins ───────────────────────────── */
+/*   clamp(60px, calc(-120px + 12.5vw), 120px)                  */
+/*   At 1440px: 60px  │  At 1680px: 90px  │  At 1920px: 120px  */
+@media (min-width: 1440px) {
+
+}
+
+/* ── 1920px — design reference (margin reaches 120px) ───────── */
+/*   Columns : 12 │  Margin : 120px │  Gutter : 20px           */
+@media (min-width: 1920px) {
+
+}

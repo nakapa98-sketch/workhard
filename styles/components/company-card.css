@@ -1,0 +1,108 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Company Card
+   ───────────────────────────────────────────────────────────────── */
+
+.company-card {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s;
+}
+
+.company-card:hover {
+  border-color: var(--color-black);
+}
+
+/* ── Logo ────────────────────────────────────────────────────── */
+
+.company-card__logo {
+  width: 64px;
+  height: 64px;
+  background-color: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.company-card__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.company-card__logo--placeholder {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+/* ── Info ────────────────────────────────────────────────────── */
+
+.company-card__name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.company-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.company-card__vacancies {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-accent);
+}
+
+/* ── Strip layout (homepage section) ────────────────────────── */
+
+.company-strip-card {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s;
+}
+
+.company-strip-card:hover {
+  border-color: var(--color-black);
+}
+
+.company-strip-card__logo {
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.company-strip-card__name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.company-strip-card__industry {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}

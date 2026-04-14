@@ -1,0 +1,66 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Hero Section
+   ───────────────────────────────────────────────────────────────── */
+
+.hero {
+  padding-block: 80px 72px;
+  padding-inline: var(--grid-margin);
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), 1fr);
+  column-gap: var(--grid-gutter);
+}
+
+.hero__content {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.hero__title {
+  font-size: clamp(36px, 4vw, 64px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.hero__subtitle {
+  font-size: clamp(16px, 1.25vw, 20px);
+  color: var(--color-text-muted);
+  max-width: 640px;
+  line-height: 1.5;
+}
+
+.hero__search {
+  grid-column: 1 / -1;
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+
+@media (min-width: 1200px) {
+  .hero__content {
+    grid-column: 1 / 9;
+  }
+
+  .hero__title {
+    font-size: clamp(48px, 4vw, 72px);
+  }
+}
+
+@media (max-width: 699px) {
+  .hero {
+    padding-block: 48px 40px;
+  }
+
+  .hero__title {
+    font-size: 32px;
+  }
+
+  .hero__content {
+    margin-bottom: 32px;
+  }
+}

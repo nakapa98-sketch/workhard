@@ -1,0 +1,176 @@
+/* ─────────────────────────────────────────────────────────────────
+   PAGE — Vacancy Catalog
+   ───────────────────────────────────────────────────────────────── */
+
+.vacancies-page {
+  padding-inline: var(--grid-margin);
+  padding-block: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.vacancies-page__search {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vacancies-page__total {
+  font-size: 15px;
+  color: var(--color-text-muted);
+}
+
+.vacancies-page__active-filters {
+  min-height: 32px;
+}
+
+/* ── Two-column layout ───────────────────────────────────────── */
+
+.vacancies-page__layout {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), 1fr);
+  column-gap: var(--grid-gutter);
+  align-items: start;
+}
+
+/* ── Filters sidebar ─────────────────────────────────────────── */
+
+.vacancies-filters {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  background-color: var(--color-surface);
+}
+
+.vacancies-filters__title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.filter-group__title {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+.filter-check,
+.filter-radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.filter-check input,
+.filter-radio input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--color-black);
+  flex-shrink: 0;
+}
+
+.filter-range {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-range__input {
+  flex: 1;
+  padding: 8px 12px;
+  font-family: var(--font-family-base);
+  font-size: 14px;
+  border: 1px solid var(--color-border);
+  background: var(--color-white);
+  color: var(--color-text);
+  outline: none;
+  min-width: 0;
+}
+
+.filter-range__input:focus {
+  border-color: var(--color-black);
+}
+
+/* ── Vacancy list ────────────────────────────────────────────── */
+
+.vacancies-list {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ── Pagination ──────────────────────────────────────────────── */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding-block: 16px;
+}
+
+.pagination__btn,
+.pagination__page {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family-base);
+  font-size: 15px;
+  background: none;
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.pagination__btn:hover,
+.pagination__page:hover {
+  border-color: var(--color-black);
+  background-color: var(--color-surface);
+}
+
+.pagination__page--active {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  border-color: var(--color-black);
+}
+
+.pagination__btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.pagination__ellipsis {
+  width: 40px;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+
+@media (min-width: 1200px) {
+  .vacancies-filters { grid-column: 1 / 4; position: sticky; top: 24px; }
+  .vacancies-list    { grid-column: 4 / 13; }
+}
+
+@media (min-width: 700px) and (max-width: 1199px) {
+  .vacancies-filters { grid-column: 1 / 3; }
+  .vacancies-list    { grid-column: 3 / 7; }
+}

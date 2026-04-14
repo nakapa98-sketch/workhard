@@ -1,0 +1,31 @@
+/* ─────────────────────────────────────────────────────────────────
+   MAIN STYLESHEET — Import order matters.
+   Base → Layout → Components → (Page overrides loaded per-page)
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── 1. Base ─────────────────────────────────────────────────── */
+@import url('base/variables.css');
+@import url('base/reset.css');
+@import url('base/typography.css');
+
+/* ── 2. Layout ───────────────────────────────────────────────── */
+@import url('layout/grid.css');
+
+/* ── 3. Components ───────────────────────────────────────────── */
+@import url('components/button.css');
+@import url('components/tag.css');
+@import url('components/badge.css');
+@import url('components/search.css');
+@import url('components/vacancy-card.css');
+@import url('components/company-card.css');
+@import url('components/article-card.css');
+@import url('components/hero.css');
+@import url('components/directions.css');
+@import url('components/promo.css');
+@import url('components/subscribe.css');
+@import url('components/footer.css');
+@import url('components/header.css');
+@import url('components/filter-drawer.css');
+@import url('components/auth-modal.css');
+@import url('components/review-modal.css');
+@import url('components/grid-overlay.css');

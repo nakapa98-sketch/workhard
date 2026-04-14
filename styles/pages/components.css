@@ -1,0 +1,51 @@
+/* ─────────────────────────────────────────────────────────────────
+   PAGE — Components Sandbox
+   Layout and chrome for the components showcase page.
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── Two-column layout: sidebar nav + main content ───────────── */
+
+.components-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.components-sidebar {
+  /* width: ; */
+  /* position: sticky; */
+  /* top: 0; */
+  /* height: 100vh; */
+  /* overflow-y: auto; */
+}
+
+.components-nav__list {
+  /* styles */
+}
+
+.components-nav__item {
+  /* styles */
+}
+
+.components-nav__link {
+  /* styles */
+}
+
+.components-main {
+  flex: 1;
+  /* padding: ; */
+}
+
+/* ── Component section block ─────────────────────────────────── */
+
+.component-section {
+  /* padding: ; */
+  /* border-bottom: ; */
+}
+
+.component-section__title {
+  /* styles */
+}
+
+.component-section__demo {
+  /* styles */
+}

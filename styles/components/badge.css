@@ -1,0 +1,48 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Badge
+   ───────────────────────────────────────────────────────────────── */
+
+/* Notification count badge on bell icon */
+.badge {
+  position: relative;
+  display: inline-flex;
+}
+
+.badge__count {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  background-color: var(--color-danger);
+  color: var(--color-white);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  border-radius: 999px;
+}
+
+/* Verified company checkmark */
+.verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-accent);
+  font-size: 13px;
+}
+
+.verified__icon {
+  width: 16px;
+  height: 16px;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+}

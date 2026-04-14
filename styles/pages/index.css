@@ -1,0 +1,63 @@
+/* ─────────────────────────────────────────────────────────────────
+   PAGE — Index (Home)
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── Hot vacancies grid ──────────────────────────────────────── */
+
+.hot-vacancies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 1200px) {
+  .hot-vacancies-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 699px) {
+  .hot-vacancies-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Companies strip ─────────────────────────────────────────── */
+
+.companies-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 700px) {
+  .companies-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .companies-strip {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* ── Tips grid ───────────────────────────────────────────────── */
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 700px) {
+  .tips-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .tips-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

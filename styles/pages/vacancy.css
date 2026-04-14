@@ -1,0 +1,218 @@
+/* ─────────────────────────────────────────────────────────────────
+   PAGE — Single Vacancy
+   ───────────────────────────────────────────────────────────────── */
+
+.vacancy-page {
+  padding-inline: var(--grid-margin);
+  padding-block: 48px;
+}
+
+.vacancy-page__inner {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), 1fr);
+  column-gap: var(--grid-gutter);
+  row-gap: 32px;
+}
+
+/* ── Main column ─────────────────────────────────────────────── */
+
+.vacancy-page__main {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ── Sidebar column ──────────────────────────────────────────── */
+
+.vacancy-page__sidebar {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (min-width: 1200px) {
+  .vacancy-page__main    { grid-column: 1 / 9; }
+  .vacancy-page__sidebar { grid-column: 9 / 13; }
+}
+
+@media (min-width: 700px) and (max-width: 1199px) {
+  .vacancy-page__main    { grid-column: 1 / 5; }
+  .vacancy-page__sidebar { grid-column: 5 / 7; }
+}
+
+/* ── Top block ───────────────────────────────────────────────── */
+
+.vacancy-top {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.vacancy-top__title {
+  font-size: clamp(28px, 3vw, 48px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.vacancy-top__company {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+}
+
+.vacancy-top__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 15px;
+  color: var(--color-text-muted);
+}
+
+.vacancy-top__salary {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.vacancy-top__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+}
+
+.vacancy-top__stats {
+  display: flex;
+  gap: 24px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* ── Section blocks ──────────────────────────────────────────── */
+
+.vacancy-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vacancy-section__title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.vacancy-section__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vacancy-section__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 20px;
+}
+
+.vacancy-section__list li {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.vacancy-section__tech-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vacancy-section__tech-label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+/* ── AI match ────────────────────────────────────────────────── */
+
+.ai-match {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ai-match__label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+.ai-match__score {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.ai-match__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ── Company sidebar card ────────────────────────────────────── */
+
+.company-sidebar {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.company-sidebar__logo {
+  width: 64px;
+  height: 64px;
+  background-color: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.company-sidebar__name {
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.company-sidebar__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.company-sidebar__rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 600;
+}

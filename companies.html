@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Каталог компаній WorkHard — понад 4 800 верифікованих роботодавців." />
+    <title>Компанії — WorkHard</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/pages/companies.css" />
+  </head>
+  <body>
+
+    <header class="site-header">
+      <div class="header__inner">
+        <div class="header__logo">
+          <a href="index.html" class="header__logo-link">Work Hard</a>
+        </div>
+        <nav class="header__nav" aria-label="Навігація">
+          <ul class="header__nav-list">
+            <li class="header__nav-item"><a class="header__nav-link" href="vacancies.html">Вакансії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="companies.html">Компанії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Поради</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="for-employers.html">Роботодавцям</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="header__action-btn" aria-label="Сповіщення">
+            <img src="assets/icons/icon_Bell.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+          <div class="header__profile-wrap" id="profile-wrap">
+            <button class="header__action-btn header__action-btn--profile"
+                    id="profile-dropdown-trigger"
+                    aria-label="Профіль"
+                    aria-expanded="false"
+                    aria-controls="profile-dropdown">
+              <img src="assets/icons/icon_User%20Circle.svg" width="44" height="44" alt="" aria-hidden="true">
+            </button>
+            <div class="header__profile-dropdown" id="profile-dropdown" hidden role="menu">
+              <a class="header__dropdown-item" href="profile.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Особистий кабінет
+              </a>
+              <a class="header__dropdown-item" href="employer.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="6" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5 6V4a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Кабінет роботодавця
+              </a>
+              <div class="header__dropdown-divider" role="separator"></div>
+              <button class="header__dropdown-item header__dropdown-item--danger" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2H3a1 1 0 00-1 1v10a1 1 0 001 1h3M10 11l3-3-3-3M13 8H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Вийти
+              </button>
+            </div>
+          </div>
+          <button class="header__action-btn header__action-btn--burger" id="header-burger"
+                  aria-label="Меню" aria-expanded="false" aria-controls="header-menu">
+            <img src="assets/icons/icon_Menu.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+        </div>
+      </div>
+      <div class="header__divider" role="separator"></div>
+      <nav class="header__menu" id="header-menu" aria-label="Мобільна навігація" hidden>
+        <ul class="header__menu-list">
+          <li class="header__menu-item"><a class="header__menu-link" href="vacancies.html">Вакансії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="companies.html">Компанії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Поради</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="for-employers.html">Роботодавцям</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="site-main">
+      <div class="companies-page">
+        <div class="companies-page__inner">
+
+          <div class="companies-page__header">
+            <h1 class="companies-page__title">Компанії</h1>
+            <p class="companies-page__count">4 823 компанії на WorkHard</p>
+            <form class="search-bar" role="search" style="max-width:600px;">
+              <div class="search-bar__field">
+                <input class="search-bar__input" type="text" placeholder="Назва компанії або галузь" autocomplete="off" />
+              </div>
+              <div class="search-bar__actions">
+                <button class="search-bar__btn-search" type="submit">Знайти</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="companies-page__filters">
+            <select class="filter-select" aria-label="Галузь">
+              <option value="">Всі галузі</option>
+              <option>IT та розробка</option>
+              <option>Фінтех</option>
+              <option>Ритейл</option>
+              <option>Логістика</option>
+              <option>Медіа</option>
+              <option>Освіта</option>
+            </select>
+            <select class="filter-select" aria-label="Розмір компанії">
+              <option value="">Будь-який розмір</option>
+              <option>До 50</option>
+              <option>50–250</option>
+              <option>250–1 000</option>
+              <option>1 000+</option>
+            </select>
+            <select class="filter-select" aria-label="Рейтинг">
+              <option value="">Будь-який рейтинг</option>
+              <option>4.5+</option>
+              <option>4.0+</option>
+              <option>3.5+</option>
+            </select>
+            <label class="filter-check">
+              <input type="checkbox" style="accent-color:var(--color-black)"> Тільки верифіковані
+            </label>
+          </div>
+
+          <div class="companies-page__grid">
+
+            <a class="company-card" href="company.html">
+              <div class="company-card__logo company-card__logo--placeholder">MB</div>
+              <div class="company-card__name">
+                Monobank
+                <span class="verified"><span class="verified__icon">✓</span></span>
+              </div>
+              <div class="company-card__meta">
+                <span>Фінтех</span>
+                <span>1 000–5 000 співробітників</span>
+                <span>⭐ 4.7 (124 відгуки)</span>
+              </div>
+              <span class="company-card__vacancies">42 активні вакансії</span>
+            </a>
+
+            <a class="company-card" href="company.html">
+              <div class="company-card__logo company-card__logo--placeholder">GR</div>
+              <div class="company-card__name">
+                Grammarly
+                <span class="verified"><span class="verified__icon">✓</span></span>
+              </div>
+              <div class="company-card__meta">
+                <span>EdTech / AI</span>
+                <span>500–1 000 співробітників</span>
+                <span>⭐ 4.9 (87 відгуки)</span>
+              </div>
+              <span class="company-card__vacancies">28 активних вакансій</span>
+            </a>
+
+            <a class="company-card" href="company.html">
+              <div class="company-card__logo company-card__logo--placeholder">NP</div>
+              <div class="company-card__name">
+                Nova Poshta
+                <span class="verified"><span class="verified__icon">✓</span></span>
+              </div>
+              <div class="company-card__meta">
+                <span>Логістика</span>
+                <span>5 000+ співробітників</span>
+                <span>⭐ 4.3 (312 відгуків)</span>
+              </div>
+              <span class="company-card__vacancies">67 активних вакансій</span>
+            </a>
+
+            <a class="company-card" href="company.html">
+              <div class="company-card__logo company-card__logo--placeholder">EP</div>
+              <div class="company-card__name">EPAM Ukraine</div>
+              <div class="company-card__meta">
+                <span>IT-аутсорсинг</span>
+                <span>5 000+ співробітників</span>
+                <span>⭐ 4.5 (245 відгуків)</span>
+              </div>
+              <span class="company-card__vacancies">115 активних вакансій</span>
+            </a>
+
+            <a class="company-card" href="company.html">
+              <div class="company-card__logo company-card__logo--placeholder">GL</div>
+              <div class="company-card__name">GlobalLogic</div>
+              <div class="company-card__meta">
+                <span>IT-аутсорсинг</span>
+                <span>1 000–5 000 співробітників</span>
+                <span>⭐ 4.4 (198 відгуків)</span>
+              </div>
+              <span class="company-card__vacancies">89 активних вакансій</span>
+            </a>
+
+            <a class="company-card" href="company.html">
+              <div class="company-card__logo company-card__logo--placeholder">PB</div>
+              <div class="company-card__name">
+                PrivatBank
+                <span class="verified"><span class="verified__icon">✓</span></span>
+              </div>
+              <div class="company-card__meta">
+                <span>Банкінг</span>
+                <span>5 000+ співробітників</span>
+                <span>⭐ 4.1 (421 відгук)</span>
+              </div>
+              <span class="company-card__vacancies">54 активні вакансії</span>
+            </a>
+
+          </div>
+
+          <nav class="pagination" aria-label="Пагінація">
+            <button class="pagination__btn" disabled aria-label="Попередня сторінка">←</button>
+            <button class="pagination__page pagination__page--active" aria-current="page">1</button>
+            <button class="pagination__page">2</button>
+            <button class="pagination__page">3</button>
+            <span class="pagination__ellipsis">…</span>
+            <button class="pagination__page">16</button>
+            <button class="pagination__btn" aria-label="Наступна сторінка">→</button>
+          </nav>
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h3 class="footer__heading">Про WorkHard</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="about.html">Про платформу</a></li>
+            <li><a class="footer__link" href="for-employers.html">Для роботодавців</a></li>
+            <li><a class="footer__link" href="for-candidates.html">Для кандидатів</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Підтримка</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="support.html">Техпідтримка</a></li>
+            <li><a class="footer__link" href="faq.html">Найчастіші питання</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Легально</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="privacy.html">Політика конфіденційності</a></li>
+            <li><a class="footer__link" href="terms.html">Умови користування</a></li>
+            <li><a class="footer__link" href="posting-rules.html">Правила розміщення</a></li>
+          </ul>
+        </div>
+        <div class="footer__bottom">
+          <a href="index.html" class="footer__logo">Work Hard</a>
+          <p class="footer__copy">&copy; 2024 WorkHard. Усі права захищені.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true">
+      <div class="grid-overlay__inner">
+        <div class="grid-overlay__col"><span class="grid-overlay__num">1</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">2</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">3</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">4</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">5</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">6</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">7</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">8</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">9</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">10</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">11</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">12</span></div>
+      </div>
+    </div>
+    <button class="grid-toggle" id="grid-toggle" aria-label="Toggle grid overlay" aria-pressed="false" title="Toggle grid (G)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1"  y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="6.25" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="11.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+      </svg>
+    </button>
+
+    <script src="scripts/components/grid-overlay.js"></script>
+    <script src="scripts/components/header.js"></script>
+    <script src="scripts/components/profile-dropdown.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Кабінет роботодавця — WorkHard. Управління вакансіями та кандидатами." />
+    <title>Кабінет роботодавця — WorkHard</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/pages/employer.css" />
+  </head>
+  <body>
+
+    <header class="site-header">
+      <div class="header__inner">
+        <div class="header__logo">
+          <a href="index.html" class="header__logo-link">Work Hard</a>
+        </div>
+        <nav class="header__nav" aria-label="Навігація">
+          <ul class="header__nav-list">
+            <li class="header__nav-item"><a class="header__nav-link" href="vacancies.html">Вакансії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="companies.html">Компанії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Поради</a></li>
+            <li class="header__nav-item"><a class="header__nav-link header__nav-link--active" href="for-employers.html">Роботодавцям</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="header__action-btn" aria-label="Сповіщення">
+            <img src="assets/icons/icon_Bell.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+          <div class="header__profile-wrap" id="profile-wrap">
+            <button class="header__action-btn header__action-btn--profile"
+                    id="profile-dropdown-trigger" aria-label="Профіль"
+                    aria-expanded="false" aria-controls="profile-dropdown">
+              <img src="assets/icons/icon_User%20Circle.svg" width="44" height="44" alt="" aria-hidden="true">
+            </button>
+            <div class="header__profile-dropdown" id="profile-dropdown" hidden role="menu">
+              <a class="header__dropdown-item" href="profile.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>Особистий кабінет
+              </a>
+              <a class="header__dropdown-item" href="employer.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="6" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5 6V4a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>Кабінет роботодавця
+              </a>
+              <div class="header__dropdown-divider" role="separator"></div>
+              <button class="header__dropdown-item header__dropdown-item--danger" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2H3a1 1 0 00-1 1v10a1 1 0 001 1h3M10 11l3-3-3-3M13 8H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>Вийти
+              </button>
+            </div>
+          </div>
+          <button class="header__action-btn header__action-btn--burger" id="header-burger"
+                  aria-label="Меню" aria-expanded="false" aria-controls="header-menu">
+            <img src="assets/icons/icon_Menu.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+        </div>
+      </div>
+      <div class="header__divider" role="separator"></div>
+      <nav class="header__menu" id="header-menu" aria-label="Мобільна навігація" hidden>
+        <ul class="header__menu-list">
+          <li class="header__menu-item"><a class="header__menu-link" href="vacancies.html">Вакансії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="companies.html">Компанії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Поради</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="for-employers.html">Роботодавцям</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="site-main">
+      <div class="employer-page">
+        <div class="employer-page__inner">
+
+          <!-- ══════════════════════════════════
+               SIDEBAR NAV
+               ══════════════════════════════════ -->
+          <aside class="employer-sidebar">
+            <div class="employer-sidebar__header">
+              <div class="employer-sidebar__logo">MB</div>
+              <div class="employer-sidebar__company">Monobank</div>
+              <span class="employer-plan-badge" id="sidebar-plan-badge">Безкоштовний</span>
+            </div>
+
+            <nav aria-label="Навігація кабінету" role="tablist">
+
+              <button class="employer-nav__item" role="tab" data-tab="dashboard" aria-selected="false">
+                <svg class="employer-nav__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <rect x="1" y="1" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10" y="1" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="1" y="10" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10" y="10" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <span class="employer-nav__label">Дашборд</span>
+              </button>
+
+              <button class="employer-nav__item" role="tab" data-tab="vacancies" aria-selected="false">
+                <svg class="employer-nav__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <rect x="2" y="3" width="14" height="12" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 3V2a2 2 0 014 0v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M5 9h8M5 12h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span class="employer-nav__label">Вакансії</span>
+                <span class="employer-nav__count" id="nav-vacancies-count">2</span>
+              </button>
+
+              <button class="employer-nav__item" role="tab" data-tab="candidates" aria-selected="false">
+                <svg class="employer-nav__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <circle cx="7" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M1 16c0-3.3 2.7-6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <circle cx="13" cy="11" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M10 17c0-1.7 1.3-3 3-3s3 1.3 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span class="employer-nav__label">Кандидати</span>
+                <span class="employer-nav__count employer-nav__count--new">12</span>
+              </button>
+
+              <button class="employer-nav__item" role="tab" data-tab="tariffs" aria-selected="false">
+                <svg class="employer-nav__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <rect x="1" y="1" width="16" height="16" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 9l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="employer-nav__label">Тарифи</span>
+              </button>
+
+              <button class="employer-nav__item" role="tab" data-tab="promotion" aria-selected="false">
+                <svg class="employer-nav__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M9 1l2.1 5.6 5.9.5-4.5 3.9 1.4 5.8L9 14l-4.9 2.8 1.4-5.8L1 7.1l5.9-.5L9 1z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                <span class="employer-nav__label">Просування</span>
+              </button>
+
+              <button class="employer-nav__item" role="tab" data-tab="company-profile" aria-selected="false">
+                <svg class="employer-nav__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <rect x="2" y="4" width="14" height="12" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 4V3a3 3 0 016 0v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <circle cx="9" cy="10" r="2" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <span class="employer-nav__label">Профіль компанії</span>
+              </button>
+
+            </nav>
+          </aside>
+
+          <!-- ══════════════════════════════════
+               MAIN CONTENT
+               ══════════════════════════════════ -->
+          <div class="employer-main">
+
+            <!-- ─────────────────────────────────
+                 PANEL: Дашборд
+                 ───────────────────────────────── -->
+            <div class="employer-panel" id="panel-dashboard" data-panel="dashboard" role="tabpanel" hidden>
+              <div>
+                <h1 class="employer-panel__title">Дашборд</h1>
+                <p class="employer-panel__subtitle">Зведена інформація по вашому кабінету</p>
+              </div>
+
+              <!-- Plan widget -->
+              <div class="plan-widget">
+                <div class="plan-widget__info">
+                  <div class="plan-widget__name">
+                    Тариф:&nbsp;<span id="dash-plan-name">Безкоштовний</span>
+                    <span class="employer-plan-badge" id="dash-plan-badge">FREE</span>
+                  </div>
+                  <div class="plan-widget__meta">
+                    Активні вакансії: <strong id="dash-plan-slots">1 / 1</strong>
+                    <span id="dash-plan-expires" style="margin-left:12px; display:none;"></span>
+                  </div>
+                </div>
+                <div class="plan-widget__actions">
+                  <button class="btn btn--primary btn--sm" data-tab-link="tariffs">Розширити тариф</button>
+                  <button class="btn btn--ghost btn--sm" id="btn-new-vacancy-dash">+ Нова вакансія</button>
+                </div>
+              </div>
+
+              <!-- Stats -->
+              <div class="employer-stats">
+                <div class="stat-card">
+                  <div class="stat-card__label">Активні вакансії</div>
+                  <div class="stat-card__value">2</div>
+                  <div class="stat-card__sub">з 1 слоту (free)</div>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-card__label">Нових відгуків</div>
+                  <div class="stat-card__value">47</div>
+                  <div class="stat-card__sub">за тиждень</div>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-card__label">Перегляди</div>
+                  <div class="stat-card__value">2 341</div>
+                  <div class="stat-card__sub">за тиждень</div>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-card__label">Середній Match</div>
+                  <div class="stat-card__value">74%</div>
+                  <div class="stat-card__sub">по всіх вакансіях</div>
+                </div>
+              </div>
+
+              <!-- Recent vacancies -->
+              <div>
+                <div class="emp-section-title">
+                  Активні вакансії
+                  <button class="btn btn--ghost btn--sm" data-tab-link="vacancies">Всі вакансії →</button>
+                </div>
+                <div style="display:flex; flex-direction:column; gap:8px; margin-top:16px;">
+                  <div class="employer-vacancy-row employer-vacancy-row--boosted">
+                    <div class="employer-vacancy-row__info">
+                      <div class="employer-vacancy-row__title">
+                        Senior Frontend Developer
+                        <span class="boost-badge">⚡ Топ</span>
+                      </div>
+                      <div class="employer-vacancy-row__meta">
+                        <span>342 перегляди</span>
+                        <span>58 відгуків</span>
+                        <span style="color:var(--color-success);">● Активна</span>
+                      </div>
+                    </div>
+                    <div class="employer-vacancy-row__actions">
+                      <a class="btn btn--ghost btn--sm" href="vacancy.html">Переглянути</a>
+                    </div>
+                  </div>
+                  <div class="employer-vacancy-row">
+                    <div class="employer-vacancy-row__info">
+                      <div class="employer-vacancy-row__title">QA Engineer (Automation)</div>
+                      <div class="employer-vacancy-row__meta">
+                        <span>187 переглядів</span>
+                        <span>24 відгуки</span>
+                        <span style="color:var(--color-success);">● Активна</span>
+                      </div>
+                    </div>
+                    <div class="employer-vacancy-row__actions">
+                      <a class="btn btn--ghost btn--sm" href="vacancy.html">Переглянути</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Top candidates -->
+              <div>
+                <div class="emp-section-title">Топ кандидати — Senior Frontend Developer</div>
+                <p style="font-size:13px; color:var(--color-text-muted); margin:8px 0 12px;">Ранжовані AI за відповідністю профілю до вакансії</p>
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                  <div class="candidate-row">
+                    <div class="candidate-row__avatar">ІП</div>
+                    <div class="candidate-row__info">
+                      <div class="candidate-row__name">Іван Петренко</div>
+                      <div class="candidate-row__title">5 р. досвіду · Senior · React, TypeScript</div>
+                    </div>
+                    <div class="candidate-row__match">87%</div>
+                    <div class="candidate-row__actions">
+                      <button class="btn btn--primary btn--sm">Запросити</button>
+                      <button class="btn btn--ghost btn--sm">Відхилити</button>
+                    </div>
+                  </div>
+                  <div class="candidate-row">
+                    <div class="candidate-row__avatar">МК</div>
+                    <div class="candidate-row__info">
+                      <div class="candidate-row__name">Марія Коваленко</div>
+                      <div class="candidate-row__title">4 р. досвіду · Middle/Senior · React, Next.js</div>
+                    </div>
+                    <div class="candidate-row__match">81%</div>
+                    <div class="candidate-row__actions">
+                      <button class="btn btn--primary btn--sm">Запросити</button>
+                      <button class="btn btn--ghost btn--sm">Відхилити</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /panel-dashboard -->
+
+
+            <!-- ─────────────────────────────────
+                 PANEL: Вакансії
+                 ───────────────────────────────── -->
+            <div class="employer-panel" id="panel-vacancies" data-panel="vacancies" role="tabpanel" hidden>
+              <div>
+                <h1 class="employer-panel__title">Вакансії</h1>
+                <p class="employer-panel__subtitle">Управління оголошеннями про роботу</p>
+              </div>
+
+              <!-- Slot meter -->
+              <div class="slot-meter" id="slot-meter">
+                <span class="slot-meter__label">Слоти:</span>
+                <div class="slot-meter__track">
+                  <div class="slot-meter__fill" id="slot-fill" data-slot-fill style="width:100%;"></div>
+                </div>
+                <span class="slot-meter__text">
+                  <span data-slot-used>1</span> / <span data-slot-total>1</span> — <span data-plan-name>Безкоштовний</span>
+                </span>
+                <button class="slot-meter__cta" data-slot-cta id="slot-upgrade-cta">
+                  Потрібно більше місць? Купити тариф →
+                </button>
+              </div>
+
+              <!-- Toolbar -->
+              <div class="vacancy-toolbar">
+                <input class="vacancy-toolbar__search" type="search" placeholder="Пошук вакансій..." aria-label="Пошук" />
+                <select class="vacancy-toolbar__filter" aria-label="Статус">
+                  <option value="">Всі статуси</option>
+                  <option value="active">Активні</option>
+                  <option value="paused">Призупинені</option>
+                  <option value="closed">Закриті</option>
+                </select>
+                <button class="btn btn--primary btn--sm" id="btn-new-vacancy">+ Нова вакансія</button>
+              </div>
+
+              <!-- Vacancy list -->
+              <div style="display:flex; flex-direction:column; gap:8px;">
+
+                <div class="employer-vacancy-row employer-vacancy-row--boosted">
+                  <div class="employer-vacancy-row__info">
+                    <div class="employer-vacancy-row__title">
+                      Senior Frontend Developer
+                      <span class="boost-badge">⚡ Топ до 28 квіт.</span>
+                    </div>
+                    <div class="employer-vacancy-row__meta">
+                      <span>342 перегляди</span>
+                      <span>58 відгуків</span>
+                      <span style="color:var(--color-success);">● Активна</span>
+                      <span>Опубліковано сьогодні</span>
+                    </div>
+                  </div>
+                  <div class="employer-vacancy-row__actions">
+                    <a class="btn btn--ghost btn--sm" href="create-vacancy.html">Редагувати</a>
+                    <button class="btn btn--secondary btn--sm"
+                            data-boost-trigger="Senior Frontend Developer">⚡ Boost</button>
+                    <a class="btn btn--ghost btn--sm" href="vacancy.html">↗</a>
+                  </div>
+                </div>
+
+                <div class="employer-vacancy-row">
+                  <div class="employer-vacancy-row__info">
+                    <div class="employer-vacancy-row__title">QA Engineer (Automation)</div>
+                    <div class="employer-vacancy-row__meta">
+                      <span>187 переглядів</span>
+                      <span>24 відгуки</span>
+                      <span style="color:var(--color-success);">● Активна</span>
+                      <span>3 дні тому</span>
+                    </div>
+                  </div>
+                  <div class="employer-vacancy-row__actions">
+                    <a class="btn btn--ghost btn--sm" href="create-vacancy.html">Редагувати</a>
+                    <button class="btn btn--secondary btn--sm"
+                            data-boost-trigger="QA Engineer (Automation)">⚡ Boost</button>
+                    <a class="btn btn--ghost btn--sm" href="vacancy.html">↗</a>
+                  </div>
+                </div>
+
+                <div class="employer-vacancy-row" style="opacity:0.55;">
+                  <div class="employer-vacancy-row__info">
+                    <div class="employer-vacancy-row__title">Product Manager</div>
+                    <div class="employer-vacancy-row__meta">
+                      <span>521 перегляд</span>
+                      <span>93 відгуки</span>
+                      <span style="color:var(--color-text-muted);">● Закрита</span>
+                    </div>
+                  </div>
+                  <div class="employer-vacancy-row__actions">
+                    <button class="btn btn--secondary btn--sm">Поновити</button>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- CTA when over limit -->
+              <div class="emp-alert emp-alert--warning" id="limit-alert" hidden>
+                <span class="emp-alert__icon">⚠️</span>
+                <div>
+                  <strong>Ліміт вакансій вичерпано.</strong> Ви використовуєте безкоштовний план (1 вакансія).
+                  Щоб опублікувати нові оголошення, оберіть один із платних тарифів.
+                  <br>
+                  <button class="btn btn--primary btn--sm" style="margin-top:10px;" data-tab-link="tariffs">
+                    Переглянути тарифи
+                  </button>
+                </div>
+              </div>
+
+            </div><!-- /panel-vacancies -->
+
+
+            <!-- ─────────────────────────────────
+                 PANEL: Кандидати
+                 ───────────────────────────────── -->
+            <div class="employer-panel" id="panel-candidates" data-panel="candidates" role="tabpanel" hidden>
+              <div>
+                <h1 class="employer-panel__title">Кандидати</h1>
+                <p class="employer-panel__subtitle">Відгуки, що надійшли на ваші вакансії</p>
+              </div>
+
+              <div class="candidates-filter">
+                <span class="candidates-filter__label">Вакансія:</span>
+                <select class="candidates-filter__select">
+                  <option value="">Всі вакансії</option>
+                  <option value="frontend" selected>Senior Frontend Developer</option>
+                  <option value="qa">QA Engineer (Automation)</option>
+                </select>
+                <select class="candidates-filter__select">
+                  <option value="">Всі статуси</option>
+                  <option value="new">Нові</option>
+                  <option value="review">На розгляді</option>
+                  <option value="invited">Запрошені</option>
+                  <option value="rejected">Відхилені</option>
+                </select>
+              </div>
+
+              <div style="display:flex; flex-direction:column; gap:8px;">
+
+                <div class="candidate-row">
+                  <div class="candidate-row__avatar">ІП</div>
+                  <div class="candidate-row__info">
+                    <div class="candidate-row__name">Іван Петренко</div>
+                    <div class="candidate-row__title">5 р. досвіду · Senior · React, TypeScript</div>
+                  </div>
+                  <div class="candidate-row__match">87%</div>
+                  <div class="candidate-row__actions">
+                    <button class="btn btn--primary btn--sm">Запросити</button>
+                    <button class="btn btn--ghost btn--sm">Відхилити</button>
+                  </div>
+                </div>
+
+                <div class="candidate-row">
+                  <div class="candidate-row__avatar">МК</div>
+                  <div class="candidate-row__info">
+                    <div class="candidate-row__name">Марія Коваленко</div>
+                    <div class="candidate-row__title">4 р. досвіду · Middle/Senior · React, Next.js</div>
+                  </div>
+                  <div class="candidate-row__match">81%</div>
+                  <div class="candidate-row__actions">
+                    <button class="btn btn--primary btn--sm">Запросити</button>
+                    <button class="btn btn--ghost btn--sm">Відхилити</button>
+                  </div>
+                </div>
+
+                <div class="candidate-row">
+                  <div class="candidate-row__avatar">ОС</div>
+                  <div class="candidate-row__info">
+                    <div class="candidate-row__name">Олег Савченко</div>
+                    <div class="candidate-row__title">6 р. досвіду · Senior · Vue, React</div>
+                  </div>
+                  <div class="candidate-row__match">76%</div>
+                  <div class="candidate-row__actions">
+                    <button class="btn btn--primary btn--sm">Запросити</button>
+                    <button class="btn btn--ghost btn--sm">Відхилити</button>
+                  </div>
+                </div>
+
+                <div class="candidate-row">
+                  <div class="candidate-row__avatar">НБ</div>
+                  <div class="candidate-row__info">
+                    <div class="candidate-row__name">Наталія Бондаренко</div>
+                    <div class="candidate-row__title">3 р. досвіду · Middle · React, Redux</div>
+                  </div>
+                  <div class="candidate-row__match">71%</div>
+                  <div class="candidate-row__actions">
+                    <button class="btn btn--primary btn--sm">Запросити</button>
+                    <button class="btn btn--ghost btn--sm">Відхилити</button>
+                  </div>
+                </div>
+
+                <div class="candidate-row" style="opacity:0.5;">
+                  <div class="candidate-row__avatar">ДМ</div>
+                  <div class="candidate-row__info">
+                    <div class="candidate-row__name">Дмитро Мороз</div>
+                    <div class="candidate-row__title">2 р. досвіду · Middle · Angular, TypeScript</div>
+                  </div>
+                  <div class="candidate-row__match" style="color:var(--color-text-muted);">58%</div>
+                  <div class="candidate-row__actions">
+                    <span style="font-size:12px; color:var(--color-text-muted);">Відхилено</span>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /panel-candidates -->
+
+
+            <!-- ─────────────────────────────────
+                 PANEL: Тарифи
+                 ───────────────────────────────── -->
+            <div class="employer-panel" id="panel-tariffs" data-panel="tariffs" role="tabpanel" hidden>
+              <div>
+                <h1 class="employer-panel__title">Тарифи</h1>
+                <p class="employer-panel__subtitle">Оберіть пакет для розміщення вакансій</p>
+              </div>
+
+              <div class="emp-alert emp-alert--info">
+                <span class="emp-alert__icon">ℹ</span>
+                Поточний тариф: <strong id="current-plan-label">Безкоштовний</strong> —
+                <span id="current-plan-detail">1 вакансія, без терміну дії.</span>
+              </div>
+
+              <div class="tariff-grid">
+
+                <!-- FREE -->
+                <div class="tariff-card" data-plan-type="free">
+                  <div>
+                    <div class="tariff-card__name">Безкоштовний</div>
+                    <div class="tariff-card__slots">1</div>
+                    <div class="tariff-card__slots-label">вакансія</div>
+                  </div>
+                  <div>
+                    <div class="tariff-card__price">0 ₴</div>
+                    <div class="tariff-card__per">завжди</div>
+                  </div>
+                  <div class="tariff-card__divider"></div>
+                  <ul class="tariff-card__features">
+                    <li class="tariff-card__feature">1 активна вакансія</li>
+                    <li class="tariff-card__feature">Базовий пошук кандидатів</li>
+                    <li class="tariff-card__feature">Публічний профіль компанії</li>
+                  </ul>
+                  <div class="tariff-card__cta">
+                    <button class="btn btn--secondary" style="width:100%;" disabled>Поточний план</button>
+                  </div>
+                </div>
+
+                <!-- STARTER -->
+                <div class="tariff-card" data-plan-type="starter">
+                  <div>
+                    <div class="tariff-card__name">Starter</div>
+                    <div class="tariff-card__slots">+2</div>
+                    <div class="tariff-card__slots-label">вакансії · 30 днів</div>
+                  </div>
+                  <div>
+                    <div class="tariff-card__price">990 ₴</div>
+                    <div class="tariff-card__per">495 ₴ / вакансія</div>
+                  </div>
+                  <div class="tariff-card__divider"></div>
+                  <ul class="tariff-card__features">
+                    <li class="tariff-card__feature">+2 слоти для вакансій</li>
+                    <li class="tariff-card__feature">Доступ до AI-підбору</li>
+                    <li class="tariff-card__feature">Пріоритетна підтримка</li>
+                  </ul>
+                  <div class="tariff-card__cta">
+                    <button class="btn btn--secondary" style="width:100%;"
+                            data-plan-buy="starter">Обрати</button>
+                  </div>
+                </div>
+
+                <!-- STANDARD -->
+                <div class="tariff-card" data-plan-type="standard">
+                  <div>
+                    <div class="tariff-card__name">Standard</div>
+                    <div class="tariff-card__slots">+3</div>
+                    <div class="tariff-card__slots-label">вакансії · 30 днів</div>
+                  </div>
+                  <div>
+                    <div class="tariff-card__price">1 290 ₴</div>
+                    <div class="tariff-card__per">430 ₴ / вакансія</div>
+                  </div>
+                  <div class="tariff-card__divider"></div>
+                  <ul class="tariff-card__features">
+                    <li class="tariff-card__feature">+3 слоти для вакансій</li>
+                    <li class="tariff-card__feature">AI-підбір кандидатів</li>
+                    <li class="tariff-card__feature">Аналітика переглядів</li>
+                    <li class="tariff-card__feature">Пріоритетна підтримка</li>
+                  </ul>
+                  <div class="tariff-card__cta">
+                    <button class="btn btn--secondary" style="width:100%;"
+                            data-plan-buy="standard">Обрати</button>
+                  </div>
+                </div>
+
+                <!-- PRO -->
+                <div class="tariff-card tariff-card--popular" data-plan-type="pro">
+                  <div class="tariff-card__badge">Популярний</div>
+                  <div>
+                    <div class="tariff-card__name">Pro</div>
+                    <div class="tariff-card__slots">+5</div>
+                    <div class="tariff-card__slots-label">вакансій · 30 днів</div>
+                  </div>
+                  <div>
+                    <div class="tariff-card__price">1 990 ₴</div>
+                    <div class="tariff-card__per">398 ₴ / вакансія</div>
+                  </div>
+                  <div class="tariff-card__divider"></div>
+                  <ul class="tariff-card__features">
+                    <li class="tariff-card__feature">+5 слотів для вакансій</li>
+                    <li class="tariff-card__feature">AI-підбір + ранжування</li>
+                    <li class="tariff-card__feature">Детальна аналітика</li>
+                    <li class="tariff-card__feature">1 безкоштовний Boost</li>
+                    <li class="tariff-card__feature">Виділений менеджер</li>
+                  </ul>
+                  <div class="tariff-card__cta">
+                    <button class="btn btn--primary" style="width:100%;"
+                            data-plan-buy="pro">Обрати</button>
+                  </div>
+                </div>
+
+                <!-- BUSINESS -->
+                <div class="tariff-card" data-plan-type="business">
+                  <div>
+                    <div class="tariff-card__name">Business</div>
+                    <div class="tariff-card__slots">+10</div>
+                    <div class="tariff-card__slots-label">вакансій · 12 місяців</div>
+                  </div>
+                  <div>
+                    <div class="tariff-card__price">3 490 ₴</div>
+                    <div class="tariff-card__per">349 ₴ / вакансія</div>
+                  </div>
+                  <div class="tariff-card__divider"></div>
+                  <ul class="tariff-card__features">
+                    <li class="tariff-card__feature">+10 слотів для вакансій</li>
+                    <li class="tariff-card__feature">Усі функції Pro</li>
+                    <li class="tariff-card__feature">3 безкоштовних Boost</li>
+                    <li class="tariff-card__feature">API доступ</li>
+                    <li class="tariff-card__feature">SLA підтримка</li>
+                  </ul>
+                  <div class="tariff-card__cta">
+                    <button class="btn btn--secondary" style="width:100%;"
+                            data-plan-buy="business">Обрати</button>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /panel-tariffs -->
+
+
+            <!-- ─────────────────────────────────
+                 PANEL: Просування
+                 ───────────────────────────────── -->
+            <div class="employer-panel" id="panel-promotion" data-panel="promotion" role="tabpanel" hidden>
+              <div>
+                <h1 class="employer-panel__title">Просування</h1>
+                <p class="employer-panel__subtitle">Підніміть видимість своїх вакансій</p>
+              </div>
+
+              <div class="promo-explainer">
+                <div class="promo-explainer__icon">⚡</div>
+                <div>
+                  <div class="promo-explainer__title">Як працює Boost?</div>
+                  <div class="promo-explainer__text">
+                    Просунута вакансія відображається вище у списку та позначається значком «Рекомендована».
+                    Вона також може показуватись у спеціальному блоці на головній сторінці та в результатах пошуку.
+                    Підняття оновлюється щодня протягом обраного терміну.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Boost packages -->
+              <div>
+                <div class="emp-section-title">Пакети просування</div>
+                <div class="boost-packages" style="margin-top:16px;">
+
+                  <div class="boost-package-card">
+                    <div class="boost-package-card__days">7</div>
+                    <div class="boost-package-card__label">днів Топ</div>
+                    <div class="boost-package-card__price">490 ₴</div>
+                    <div class="boost-package-card__includes">Підняття в списку · Мітка «Рекомендована»</div>
+                  </div>
+
+                  <div class="boost-package-card boost-package-card--popular">
+                    <div class="boost-package-card__badge">Популярний</div>
+                    <div class="boost-package-card__days">14</div>
+                    <div class="boost-package-card__label">днів Топ</div>
+                    <div class="boost-package-card__price">890 ₴</div>
+                    <div class="boost-package-card__includes">Підняття в списку · Мітка · Email-розсилка</div>
+                  </div>
+
+                  <div class="boost-package-card">
+                    <div class="boost-package-card__days">30</div>
+                    <div class="boost-package-card__label">днів Топ + Виділена</div>
+                    <div class="boost-package-card__price">1 490 ₴</div>
+                    <div class="boost-package-card__includes">Все з 14 днів + Виділений колір + Банер</div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Vacancy boost list -->
+              <div>
+                <div class="emp-section-title">Ваші вакансії</div>
+                <div style="display:flex; flex-direction:column; gap:8px; margin-top:16px;">
+
+                  <div class="boost-row">
+                    <div class="boost-row__info">
+                      <div class="boost-row__title">Senior Frontend Developer</div>
+                      <div class="boost-row__status">Активна · 342 перегляди</div>
+                    </div>
+                    <span class="boost-status-badge">⚡ Топ до 28 квіт.</span>
+                    <button class="btn btn--secondary btn--sm"
+                            data-boost-trigger="Senior Frontend Developer">Продовжити</button>
+                  </div>
+
+                  <div class="boost-row">
+                    <div class="boost-row__info">
+                      <div class="boost-row__title">QA Engineer (Automation)</div>
+                      <div class="boost-row__status">Активна · 187 переглядів</div>
+                    </div>
+                    <span class="boost-status-badge boost-status-badge--inactive">Без просування</span>
+                    <button class="btn btn--primary btn--sm"
+                            data-boost-trigger="QA Engineer (Automation)">⚡ Просунути</button>
+                  </div>
+
+                </div>
+              </div>
+            </div><!-- /panel-promotion -->
+
+
+            <!-- ─────────────────────────────────
+                 PANEL: Профіль компанії
+                 ───────────────────────────────── -->
+            <div class="employer-panel" id="panel-company-profile" data-panel="company-profile" role="tabpanel" hidden>
+              <div>
+                <h1 class="employer-panel__title">Профіль компанії</h1>
+                <p class="employer-panel__subtitle">Ця інформація відображається на публічній сторінці компанії</p>
+              </div>
+
+              <form class="comp-form" id="comp-profile-form" novalidate>
+
+                <!-- Logo -->
+                <div>
+                  <div class="comp-form__section-title">Логотип</div>
+                  <div class="comp-logo-upload" style="margin-top:16px;">
+                    <div class="comp-logo-preview">MB</div>
+                    <div>
+                      <button class="btn btn--secondary btn--sm" type="button">Завантажити зображення</button>
+                      <div class="comp-logo-upload__hint" style="margin-top:8px;">
+                        PNG або JPG, мін. 200×200 px, до 2 МБ
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Basic info -->
+                <div>
+                  <div class="comp-form__section-title">Основна інформація</div>
+                </div>
+
+                <div class="comp-form__row">
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-name">Назва компанії <span>*</span></label>
+                    <input class="comp-field__input" id="cp-name" name="name" type="text"
+                           value="Monobank" required />
+                  </div>
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-website">Вебсайт</label>
+                    <input class="comp-field__input" id="cp-website" name="website" type="url"
+                           placeholder="https://monobank.ua" value="https://monobank.ua" />
+                  </div>
+                </div>
+
+                <div class="comp-form__row">
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-industry">Галузь <span>*</span></label>
+                    <select class="comp-field__select" id="cp-industry" name="industry" required>
+                      <option value="">Оберіть галузь</option>
+                      <option value="fintech" selected>Фінтех / Банкінг</option>
+                      <option value="it">IT / Розробка</option>
+                      <option value="retail">Рітейл</option>
+                      <option value="manufacturing">Виробництво</option>
+                      <option value="edu">Освіта</option>
+                      <option value="healthcare">Медицина</option>
+                      <option value="logistics">Логістика</option>
+                    </select>
+                  </div>
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-size">Кількість працівників <span>*</span></label>
+                    <select class="comp-field__select" id="cp-size" name="size" required>
+                      <option value="">Оберіть</option>
+                      <option value="1-10">1–10</option>
+                      <option value="11-50">11–50</option>
+                      <option value="51-200">51–200</option>
+                      <option value="201-1000">201–1 000</option>
+                      <option value="1001-5000" selected>1 001–5 000</option>
+                      <option value="5000+">5 000+</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="comp-form__row">
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-founded">Рік заснування</label>
+                    <input class="comp-field__input" id="cp-founded" name="founded" type="number"
+                           min="1900" max="2025" value="2017" />
+                  </div>
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-country">Країна</label>
+                    <select class="comp-field__select" id="cp-country" name="country">
+                      <option value="ua" selected>Україна</option>
+                      <option value="pl">Польща</option>
+                      <option value="de">Німеччина</option>
+                      <option value="other">Інше</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="comp-field">
+                  <label class="comp-field__label" for="cp-description">Опис компанії</label>
+                  <textarea class="comp-field__textarea" id="cp-description" name="description"
+                            placeholder="Розкажіть про компанію: місія, продукти, культура..."
+                            rows="4">Monobank — перший повністю мобільний банк України. Ми будуємо зручний фінансовий сервіс, яким користуються мільйони українців.</textarea>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                  <div class="comp-form__section-title">Реєстраційні дані</div>
+                </div>
+
+                <div class="comp-form__row">
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-edrpou">ЄДРПОУ / NIP</label>
+                    <input class="comp-field__input" id="cp-edrpou" name="edrpou" type="text"
+                           placeholder="12345678" />
+                  </div>
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-address">Юридична адреса</label>
+                    <input class="comp-field__input" id="cp-address" name="address" type="text"
+                           placeholder="м. Київ, вул. ..." />
+                  </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                  <div class="comp-form__section-title">Контактна особа</div>
+                </div>
+
+                <div class="comp-form__row">
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-contact-name">Ім'я та прізвище <span>*</span></label>
+                    <input class="comp-field__input" id="cp-contact-name" name="contact_name" type="text"
+                           placeholder="Іван Петренко" required />
+                  </div>
+                  <div class="comp-field">
+                    <label class="comp-field__label" for="cp-contact-email">Email <span>*</span></label>
+                    <input class="comp-field__input" id="cp-contact-email" name="contact_email" type="email"
+                           placeholder="hr@company.ua" required />
+                  </div>
+                </div>
+
+                <div style="display:flex; gap:12px; flex-wrap:wrap; padding-top:8px;">
+                  <button class="btn btn--primary" type="button">Зберегти зміни</button>
+                  <a class="btn btn--ghost" href="company.html">Переглянути публічну сторінку ↗</a>
+                </div>
+
+              </form>
+            </div><!-- /panel-company-profile -->
+
+          </div><!-- /employer-main -->
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h3 class="footer__heading">Про WorkHard</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="about.html">Про платформу</a></li>
+            <li><a class="footer__link" href="for-employers.html">Для роботодавців</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Підтримка</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="support.html">Техпідтримка</a></li>
+            <li><a class="footer__link" href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Легально</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="privacy.html">Конфіденційність</a></li>
+            <li><a class="footer__link" href="terms.html">Умови</a></li>
+          </ul>
+        </div>
+        <div class="footer__bottom">
+          <a href="index.html" class="footer__logo">Work Hard</a>
+          <p class="footer__copy">&copy; 2024 WorkHard. Усі права захищені.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ════════════════════════════════════════════════════════
+         LIMIT GATE MODAL
+         ════════════════════════════════════════════════════════ -->
+
+    <div class="emp-overlay" id="limit-overlay" aria-hidden="true"></div>
+
+    <div class="emp-modal emp-modal--wide" id="limit-modal" role="dialog"
+         aria-modal="true" aria-labelledby="limit-modal-title" hidden>
+
+      <!-- Step: plans -->
+      <div data-limit-step="plans">
+        <div class="emp-modal__header">
+          <div>
+            <h2 class="emp-modal__title" id="limit-modal-title">Ліміт вакансій вичерпано</h2>
+            <p class="emp-modal__subtitle">Оберіть тариф для публікації додаткових вакансій</p>
+          </div>
+          <button class="emp-modal__close" id="limit-modal-close" aria-label="Закрити">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="emp-modal__body">
+          <div class="limit-usage">
+            <span class="limit-usage__icon">🔒</span>
+            <div class="limit-usage__text">
+              Ви використовуєте <strong>Безкоштовний план</strong> — активна <strong>1 з 1</strong> вакансії.
+              Придбайте пакет, щоб розмістити більше.
+            </div>
+          </div>
+          <div class="limit-plan-grid">
+            <div class="limit-plan-card" data-buy-plan="starter">
+              <div class="limit-plan-card__name">Starter</div>
+              <div class="limit-plan-card__slots">+2</div>
+              <div class="limit-plan-card__price">990 ₴</div>
+              <div class="limit-plan-card__period">30 днів</div>
+            </div>
+            <div class="limit-plan-card limit-plan-card--popular" data-buy-plan="standard">
+              <div class="limit-plan-card__name">Standard</div>
+              <div class="limit-plan-card__slots">+3</div>
+              <div class="limit-plan-card__price">1 290 ₴</div>
+              <div class="limit-plan-card__period">30 днів</div>
+            </div>
+            <div class="limit-plan-card limit-plan-card--popular" data-buy-plan="pro">
+              <div class="limit-plan-card__name">Pro</div>
+              <div class="limit-plan-card__slots">+5</div>
+              <div class="limit-plan-card__price">1 990 ₴</div>
+              <div class="limit-plan-card__period">30 днів</div>
+            </div>
+            <div class="limit-plan-card" data-buy-plan="business">
+              <div class="limit-plan-card__name">Business</div>
+              <div class="limit-plan-card__slots">+10</div>
+              <div class="limit-plan-card__price">3 490 ₴</div>
+              <div class="limit-plan-card__period">12 місяців</div>
+            </div>
+          </div>
+        </div>
+        <div class="emp-modal__footer">
+          <button class="btn btn--ghost" id="limit-modal-close-2">Скасувати</button>
+        </div>
+      </div>
+
+      <!-- Step: payment -->
+      <div data-limit-step="payment" hidden>
+        <div class="emp-modal__header">
+          <div>
+            <h2 class="emp-modal__title">Оплата тарифу</h2>
+            <p class="emp-modal__subtitle">Введіть дані картки для оплати</p>
+          </div>
+          <button class="emp-modal__close" id="limit-modal-close-pay" aria-label="Закрити">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="emp-modal__body">
+          <div class="pay-summary">
+            <div class="pay-summary__label" id="pay-plan-name">Pro — 5 вакансій</div>
+            <div class="pay-summary__price" id="pay-plan-price">1 990 ₴</div>
+          </div>
+          <div class="pay-form">
+            <div class="pay-field">
+              <label class="pay-field__label" for="pay-card">Номер картки</label>
+              <input class="pay-field__input" id="pay-card" name="card" type="text"
+                     placeholder="0000 0000 0000 0000" maxlength="19" data-card-input />
+            </div>
+            <div class="pay-field-row">
+              <div class="pay-field">
+                <label class="pay-field__label" for="pay-expiry">Термін дії</label>
+                <input class="pay-field__input" id="pay-expiry" name="expiry" type="text"
+                       placeholder="MM / YY" maxlength="7" data-expiry-input />
+              </div>
+              <div class="pay-field">
+                <label class="pay-field__label" for="pay-cvv">CVV</label>
+                <input class="pay-field__input" id="pay-cvv" name="cvv" type="password"
+                       placeholder="•••" maxlength="3" />
+              </div>
+            </div>
+            <div class="pay-field">
+              <label class="pay-field__label" for="pay-name">Ім'я власника</label>
+              <input class="pay-field__input" id="pay-name" name="holder" type="text"
+                     placeholder="IVAN PETRENKO" style="text-transform:uppercase;" />
+            </div>
+            <div class="pay-secure-note">
+              🔒 Захищено шифруванням SSL. Дані картки не зберігаються.
+            </div>
+          </div>
+        </div>
+        <div class="emp-modal__footer">
+          <button class="btn btn--ghost" id="limit-pay-back">← Назад</button>
+          <button class="btn btn--primary" id="limit-pay-btn">Оплатити</button>
+        </div>
+      </div>
+
+      <!-- Step: success -->
+      <div data-limit-step="success" hidden>
+        <div class="emp-modal__header" style="border-bottom:none;">
+          <div style="width:36px; height:36px;"></div>
+          <button class="emp-modal__close" id="limit-modal-close-success" aria-label="Закрити">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="emp-modal__body">
+          <div class="pay-success">
+            <div class="pay-success__icon">✓</div>
+            <div class="pay-success__title">Оплата успішна!</div>
+            <div class="pay-success__detail">
+              Тариф <strong id="success-plan-name">Pro</strong> активовано.<br>
+              Додано <strong id="success-slots">5</strong> слотів для вакансій.<br>
+              Термін дії: <strong id="success-expires">30 днів</strong>.
+            </div>
+            <button class="btn btn--primary" id="go-create-btn" style="width:100%;">
+              Створити вакансію →
+            </button>
+            <button class="btn btn--ghost" id="go-tariffs-close" style="width:100%;">
+              Закрити
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /limit-modal -->
+
+
+    <!-- ════════════════════════════════════════════════════════
+         BOOST MODAL
+         ════════════════════════════════════════════════════════ -->
+
+    <div class="emp-overlay" id="boost-overlay" aria-hidden="true"></div>
+
+    <div class="emp-modal" id="boost-modal" role="dialog"
+         aria-modal="true" aria-labelledby="boost-modal-title" hidden>
+
+      <!-- Step: options -->
+      <div data-boost-step="options">
+        <div class="emp-modal__header">
+          <div>
+            <h2 class="emp-modal__title" id="boost-modal-title">⚡ Boost вакансії</h2>
+            <p class="emp-modal__subtitle"><span id="boost-vacancy-name">Вакансія</span></p>
+          </div>
+          <button class="emp-modal__close" id="boost-modal-close" aria-label="Закрити">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="emp-modal__body">
+          <p style="font-size:14px; color:var(--color-text-muted); margin-bottom:16px;">
+            Оберіть тривалість просування. Вакансія отримає значок «Рекомендована» та підніметься у списку.
+          </p>
+          <div class="boost-options-grid">
+            <div class="boost-option-card" data-boost-option="0">
+              <div class="boost-option-card__days">7</div>
+              <div class="boost-option-card__label">днів Топ</div>
+              <div class="boost-option-card__price">490 ₴</div>
+              <div class="boost-option-card__includes">Підняття + мітка</div>
+            </div>
+            <div class="boost-option-card boost-option-card--popular" data-boost-option="1">
+              <div class="boost-option-card__days">14</div>
+              <div class="boost-option-card__label">днів Топ</div>
+              <div class="boost-option-card__price">890 ₴</div>
+              <div class="boost-option-card__includes">Підняття + мітка + розсилка</div>
+            </div>
+            <div class="boost-option-card" data-boost-option="2">
+              <div class="boost-option-card__days">30</div>
+              <div class="boost-option-card__label">днів + Виділена</div>
+              <div class="boost-option-card__price">1 490 ₴</div>
+              <div class="boost-option-card__includes">Всe вище + виділений колір + банер</div>
+            </div>
+          </div>
+        </div>
+        <div class="emp-modal__footer">
+          <button class="btn btn--ghost" id="boost-cancel">Скасувати</button>
+          <button class="btn btn--primary" id="boost-pay-btn" disabled>Далі до оплати →</button>
+        </div>
+      </div>
+
+      <!-- Step: payment -->
+      <div data-boost-step="payment" hidden>
+        <div class="emp-modal__header">
+          <div>
+            <h2 class="emp-modal__title">Оплата Boost</h2>
+            <p class="emp-modal__subtitle">Введіть дані картки</p>
+          </div>
+          <button class="emp-modal__close" id="boost-modal-close-pay" aria-label="Закрити">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="emp-modal__body">
+          <div class="pay-summary">
+            <div class="pay-summary__label" id="boost-pay-name">Топ 14 днів — Вакансія</div>
+            <div class="pay-summary__price" id="boost-pay-price">890 ₴</div>
+          </div>
+          <div class="pay-form">
+            <div class="pay-field">
+              <label class="pay-field__label" for="boost-card">Номер картки</label>
+              <input class="pay-field__input" id="boost-card" name="card" type="text"
+                     placeholder="0000 0000 0000 0000" maxlength="19" data-card-input />
+            </div>
+            <div class="pay-field-row">
+              <div class="pay-field">
+                <label class="pay-field__label" for="boost-expiry">Термін дії</label>
+                <input class="pay-field__input" id="boost-expiry" name="expiry" type="text"
+                       placeholder="MM / YY" maxlength="7" data-expiry-input />
+              </div>
+              <div class="pay-field">
+                <label class="pay-field__label" for="boost-cvv">CVV</label>
+                <input class="pay-field__input" id="boost-cvv" name="cvv" type="password"
+                       placeholder="•••" maxlength="3" />
+              </div>
+            </div>
+            <div class="pay-secure-note">🔒 Захищено шифруванням SSL.</div>
+          </div>
+        </div>
+        <div class="emp-modal__footer">
+          <button class="btn btn--ghost" id="boost-pay-back">← Назад</button>
+          <button class="btn btn--primary" id="boost-confirm-btn">Оплатити</button>
+        </div>
+      </div>
+
+      <!-- Step: success -->
+      <div data-boost-step="success" hidden>
+        <div class="emp-modal__header" style="border-bottom:none;">
+          <div></div>
+          <button class="emp-modal__close" id="boost-modal-close-success" aria-label="Закрити">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="emp-modal__body">
+          <div class="pay-success">
+            <div class="pay-success__icon">⚡</div>
+            <div class="pay-success__title">Boost активовано!</div>
+            <div class="pay-success__detail">
+              Вакансія <strong id="boost-success-name">Вакансія</strong><br>
+              просувається протягом <strong id="boost-success-days">14 днів</strong>.<br>
+              Вона вже відображається вище у списку.
+            </div>
+            <button class="btn btn--primary" id="boost-done-btn" style="width:100%;">Чудово!</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /boost-modal -->
+
+    <!-- Grid overlay -->
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true">
+      <div class="grid-overlay__inner">
+        <div class="grid-overlay__col"><span class="grid-overlay__num">1</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">2</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">3</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">4</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">5</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">6</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">7</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">8</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">9</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">10</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">11</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">12</span></div>
+      </div>
+    </div>
+    <button class="grid-toggle" id="grid-toggle" aria-label="Toggle grid overlay" aria-pressed="false" title="Toggle grid (G)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1"  y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="6.25" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="11.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+      </svg>
+    </button>
+
+    <script src="scripts/components/grid-overlay.js"></script>
+    <script src="scripts/components/header.js"></script>
+    <script src="scripts/components/profile-dropdown.js"></script>
+    <script src="scripts/components/profile-tabs.js"></script>
+    <script src="scripts/components/employer.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

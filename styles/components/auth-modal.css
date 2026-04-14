@@ -1,0 +1,243 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Auth Modal (Login / Register)
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── Overlay ─────────────────────────────────────────────────── */
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 610;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.auth-overlay--visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ── Modal ───────────────────────────────────────────────────── */
+.auth-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.97);
+  width: calc(100% - 32px);
+  max-width: 440px;
+  background-color: var(--color-white);
+  z-index: 611;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.auth-modal--open {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.auth-modal[hidden] { display: none; }
+
+/* ── Header ──────────────────────────────────────────────────── */
+.auth-modal__header {
+  padding: 24px 28px 0;
+  flex-shrink: 0;
+}
+
+.auth-modal__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.auth-modal__title {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.auth-modal__close {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  color: var(--color-text-muted);
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.auth-modal__close:hover {
+  color: var(--color-black);
+  border-color: var(--color-black);
+}
+
+/* ── Context hint ────────────────────────────────────────────── */
+.auth-hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  background-color: #EDF5FF;
+  border-left: 3px solid var(--color-accent);
+  font-size: 14px;
+  color: var(--color-text);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.auth-hint[hidden] { display: none; }
+
+.auth-hint__icon {
+  flex-shrink: 0;
+  font-size: 16px;
+  color: var(--color-accent);
+  margin-top: 1px;
+}
+
+/* ── Tabs ────────────────────────────────────────────────────── */
+.auth-tabs {
+  display: flex;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.auth-tab {
+  padding: 10px 20px;
+  font-family: var(--font-family-base);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  cursor: pointer;
+  transition: color 0.15s;
+  white-space: nowrap;
+}
+
+.auth-tab:hover { color: var(--color-text); }
+
+.auth-tab--active {
+  color: var(--color-black);
+  font-weight: 700;
+  border-bottom-color: var(--color-black);
+}
+
+/* ── Body ────────────────────────────────────────────────────── */
+.auth-modal__body {
+  padding: 24px 28px 28px;
+}
+
+/* ── Forms ───────────────────────────────────────────────────── */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-field__label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.auth-field__input {
+  padding: 11px 16px;
+  font-family: var(--font-family-base);
+  font-size: 15px;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  transition: border-color 0.15s;
+}
+
+.auth-field__input:focus {
+  outline: none;
+  border-color: var(--color-black);
+}
+
+/* ── Forgot link ─────────────────────────────────────────────── */
+.auth-forgot {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  text-align: right;
+  margin-top: -8px;
+  transition: color 0.15s;
+}
+
+.auth-forgot:hover { color: var(--color-black); }
+
+/* ── Divider ─────────────────────────────────────────────────── */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-border);
+}
+
+/* ── Guest link ──────────────────────────────────────────────── */
+.auth-guest-link {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  text-align: center;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.auth-guest-link:hover { color: var(--color-black); }
+
+/* ── Error message ───────────────────────────────────────────── */
+.auth-error {
+  font-size: 13px;
+  color: var(--color-danger);
+  display: none;
+  padding: 10px 14px;
+  background-color: #FFF0EE;
+  border-left: 3px solid var(--color-danger);
+}
+
+.auth-error--visible { display: block; }
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 699px) {
+  .auth-modal {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transform: translateY(20px);
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .auth-modal--open { transform: translateY(0); }
+
+  .auth-modal__header { padding: 20px 20px 0; }
+  .auth-modal__body   { padding: 20px; }
+}

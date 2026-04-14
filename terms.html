@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Умови користування — WorkHard</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/pages/info.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header__inner">
+        <div class="header__logo"><a href="index.html" class="header__logo-link">Work Hard</a></div>
+        <nav class="header__nav" aria-label="Навігація"><ul class="header__nav-list"><li class="header__nav-item"><a class="header__nav-link" href="vacancies.html">Вакансії</a></li><li class="header__nav-item"><a class="header__nav-link" href="companies.html">Компанії</a></li><li class="header__nav-item"><a class="header__nav-link" href="#">Поради</a></li><li class="header__nav-item"><a class="header__nav-link" href="for-employers.html">Роботодавцям</a></li></ul></nav>
+        <div class="header__actions"><button class="header__action-btn" aria-label="Сповіщення"><img src="assets/icons/icon_Bell.svg" width="44" height="44" alt="" aria-hidden="true"></button><div class="header__profile-wrap" id="profile-wrap">
+            <button class="header__action-btn header__action-btn--profile"
+                    id="profile-dropdown-trigger"
+                    aria-label="Профіль"
+                    aria-expanded="false"
+                    aria-controls="profile-dropdown">
+              <img src="assets/icons/icon_User%20Circle.svg" width="44" height="44" alt="" aria-hidden="true">
+            </button>
+            <div class="header__profile-dropdown" id="profile-dropdown" hidden role="menu">
+              <a class="header__dropdown-item" href="profile.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Особистий кабінет
+              </a>
+              <a class="header__dropdown-item" href="employer.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="6" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5 6V4a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Кабінет роботодавця
+              </a>
+              <div class="header__dropdown-divider" role="separator"></div>
+              <button class="header__dropdown-item header__dropdown-item--danger" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2H3a1 1 0 00-1 1v10a1 1 0 001 1h3M10 11l3-3-3-3M13 8H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Вийти
+              </button>
+            </div>
+          </div><button class="header__action-btn header__action-btn--burger" id="header-burger" aria-label="Меню" aria-expanded="false" aria-controls="header-menu"><img src="assets/icons/icon_Menu.svg" width="44" height="44" alt="" aria-hidden="true"></button></div>
+      </div>
+      <div class="header__divider" role="separator"></div>
+      <nav class="header__menu" id="header-menu" aria-label="Мобільна навігація" hidden><ul class="header__menu-list"><li class="header__menu-item"><a class="header__menu-link" href="vacancies.html">Вакансії</a></li><li class="header__menu-item"><a class="header__menu-link" href="companies.html">Компанії</a></li><li class="header__menu-item"><a class="header__menu-link" href="#">Поради</a></li><li class="header__menu-item"><a class="header__menu-link" href="for-employers.html">Роботодавцям</a></li></ul></nav>
+    </header>
+
+    <main class="site-main">
+      <div class="info-page">
+        <div class="info-page__inner">
+          <a class="info-page__back" href="javascript:history.back()">← Назад</a>
+          <div class="info-page__content">
+            <div class="info-hero">
+              <p class="info-hero__label">Легально</p>
+              <h1 class="info-hero__title">Умови користування</h1>
+              <p class="info-hero__text">Оновлено: 1 січня 2024 року. Користуючись платформою WorkHard, ви погоджуєтесь з цими умовами.</p>
+            </div>
+            <div class="info-section">
+              <h2 class="info-section__title">Правила розміщення вакансій</h2>
+              <ul class="info-section__list">
+                <li>Вакансії повинні відображати реальну відкриту позицію</li>
+                <li>Забороняється розміщення дискримінаційних вимог за ознакою статі, віку, раси, релігії</li>
+                <li>Вимоги повинні відповідати заявленому рівню позиції</li>
+                <li>Обов'язкова вказівка формату роботи (офіс/гібрид/дистанційно)</li>
+              </ul>
+            </div>
+            <div class="info-section">
+              <h2 class="info-section__title">Відповідальність роботодавців</h2>
+              <ul class="info-section__list">
+                <li>Роботодавці несуть повну відповідальність за достовірність інформації у вакансіях</li>
+                <li>Забороняється збирати персональні дані кандидатів поза межами платформи без їх згоди</li>
+                <li>WorkHard має право видалити вакансію без попередження у разі порушення правил</li>
+              </ul>
+            </div>
+            <div class="info-section">
+              <h2 class="info-section__title">Модерація та блокування</h2>
+              <p class="info-section__text">WorkHard залишає за собою право модерувати будь-який контент та блокувати акаунти, що порушують правила платформи або законодавство України.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer"><div class="footer__inner"><div class="footer__col"><h3 class="footer__heading">Про WorkHard</h3><ul class="footer__list"><li><a class="footer__link" href="about.html">Про платформу</a></li><li><a class="footer__link" href="for-employers.html">Для роботодавців</a></li><li><a class="footer__link" href="for-candidates.html">Для кандидатів</a></li></ul></div><div class="footer__col"><h3 class="footer__heading">Підтримка</h3><ul class="footer__list"><li><a class="footer__link" href="support.html">Техпідтримка</a></li><li><a class="footer__link" href="faq.html">Найчастіші питання</a></li></ul></div><div class="footer__col"><h3 class="footer__heading">Легально</h3><ul class="footer__list"><li><a class="footer__link" href="privacy.html">Політика конфіденційності</a></li><li><a class="footer__link" href="terms.html">Умови користування</a></li><li><a class="footer__link" href="posting-rules.html">Правила розміщення</a></li></ul></div><div class="footer__bottom"><a href="index.html" class="footer__logo">Work Hard</a><p class="footer__copy">&copy; 2024 WorkHard. Усі права захищені.</p></div></div></footer>
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true"><div class="grid-overlay__inner"><div class="grid-overlay__col"><span class="grid-overlay__num">1</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">2</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">3</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">4</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">5</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">6</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">7</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">8</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">9</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">10</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">11</span></div><div class="grid-overlay__col"><span class="grid-overlay__num">12</span></div></div></div>
+    <button class="grid-toggle" id="grid-toggle" aria-label="Toggle grid overlay" aria-pressed="false" title="Toggle grid (G)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="1" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="6.25" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="11.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg></button>
+    <script src="scripts/components/grid-overlay.js"></script><script src="scripts/components/header.js"></script><script src="scripts/components/profile-dropdown.js"></script><script src="scripts/main.js"></script>
+  </body>
+</html>

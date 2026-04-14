@@ -1,0 +1,295 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Filter Drawer (slide-in panel from right)
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── Overlay ─────────────────────────────────────────────────── */
+.filter-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.filter-overlay--visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ── Drawer ──────────────────────────────────────────────────── */
+.filter-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--color-white);
+  z-index: 501;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.filter-drawer[hidden] {
+  display: flex; /* keep flex layout; visibility handled by transform */
+}
+
+.filter-drawer--open {
+  transform: translateX(0);
+}
+
+/* ── Header ─────────────────────────────────────────────────── */
+.filter-drawer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.filter-drawer__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.filter-drawer__close {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  border-radius: 4px;
+  transition: color 0.15s, background-color 0.15s;
+}
+
+.filter-drawer__close:hover {
+  color: var(--color-text);
+  background-color: var(--color-surface);
+}
+
+/* ── Body (scrollable) ───────────────────────────────────────── */
+.filter-drawer__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0;
+}
+
+.filter-drawer__section {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.filter-drawer__section:last-child {
+  border-bottom: none;
+}
+
+.filter-drawer__section-title {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  margin-bottom: 16px;
+}
+
+/* ── Toggle switch rows ──────────────────────────────────────── */
+.filter-toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.filter-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  cursor: pointer;
+  border-bottom: 1px solid var(--color-border);
+  gap: 12px;
+}
+
+.filter-toggle:last-child {
+  border-bottom: none;
+}
+
+.filter-toggle__label {
+  font-size: 15px;
+  color: var(--color-text);
+  flex: 1;
+  user-select: none;
+}
+
+.filter-toggle__input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Custom switch track */
+.filter-toggle__switch {
+  flex-shrink: 0;
+  width: 44px;
+  height: 24px;
+  background-color: var(--color-border);
+  border-radius: 12px;
+  position: relative;
+  transition: background-color 0.2s;
+}
+
+.filter-toggle__switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  background-color: var(--color-white);
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.filter-toggle__input:checked + .filter-toggle__switch {
+  background-color: var(--color-black);
+}
+
+.filter-toggle__input:checked + .filter-toggle__switch::after {
+  transform: translateX(20px);
+}
+
+.filter-toggle__input:focus-visible + .filter-toggle__switch {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ── Checkbox rows ───────────────────────────────────────────── */
+.filter-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  cursor: pointer;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.filter-checkbox:last-child {
+  border-bottom: none;
+}
+
+.filter-checkbox__input {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--color-border);
+  border-radius: 3px;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.filter-checkbox__input:checked {
+  background-color: var(--color-black);
+  border-color: var(--color-black);
+}
+
+.filter-checkbox__input:checked::after {
+  content: '';
+  position: absolute;
+  left: 3px;
+  top: 0px;
+  width: 6px;
+  height: 10px;
+  border: 2px solid var(--color-white);
+  border-top: none;
+  border-left: none;
+  transform: rotate(45deg);
+}
+
+.filter-checkbox__input:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.filter-checkbox__name {
+  flex: 1;
+  font-size: 15px;
+  color: var(--color-text);
+  user-select: none;
+}
+
+.filter-checkbox__count {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+/* ── Footer ──────────────────────────────────────────────────── */
+.filter-drawer__footer {
+  display: flex;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--color-border);
+  flex-shrink: 0;
+  background-color: var(--color-white);
+}
+
+.filter-drawer__footer .btn {
+  flex: 1;
+}
+
+/* ── Active filter indicator on trigger button ────────────────── */
+.search-bar__btn-filter--active {
+  color: var(--color-black);
+  font-weight: 600;
+}
+
+.search-bar__btn-filter--active::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 699px) {
+  .filter-drawer {
+    max-width: 100%;
+  }
+
+  .filter-drawer__header {
+    padding: 16px 20px;
+  }
+
+  .filter-drawer__section {
+    padding: 16px 20px;
+  }
+
+  .filter-drawer__footer {
+    padding: 14px 20px;
+  }
+}

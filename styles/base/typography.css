@@ -1,0 +1,140 @@
+/* ─────────────────────────────────────────────────────────────────
+   TYPOGRAPHY — Base type styles
+   Define font-face declarations and global type rules here.
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── @font-face — HelveticaNeue Cyr ─────────────────────────── */
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-UltraLight.ttf') format('truetype');
+  font-weight: 100;
+  font-style : normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-UltraLightItalic.ttf') format('truetype');
+  font-weight: 100;
+  font-style : italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-Thin.ttf') format('truetype');
+  font-weight: 200;
+  font-style : normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-ThinItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-style : italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style : normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style : italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-Roman.ttf') format('truetype');
+  font-weight: 400;
+  font-style : normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style : italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style : normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style : italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style : normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style : italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-Heavy.ttf') format('truetype');
+  font-weight: 800;
+  font-style : normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-HeavyItalic.ttf') format('truetype');
+  font-weight: 800;
+  font-style : italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style : normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('../../assets/fonts/HelveticaNeueCyr-BlackItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style : italic;
+  font-display: swap;
+}
+
+/* ── Global type ─────────────────────────────────────────────── */
+
+body {
+  font-family: var(--font-family-base);
+}

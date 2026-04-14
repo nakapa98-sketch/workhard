@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Особистий кабінет — WorkHard." />
+    <title>Мій кабінет — WorkHard</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/pages/profile.css" />
+  </head>
+  <body>
+
+    <!-- ── Header ── -->
+    <header class="site-header">
+      <div class="header__inner">
+
+        <div class="header__logo">
+          <a href="index.html" class="header__logo-link">Work Hard</a>
+        </div>
+
+        <nav class="header__nav" aria-label="Навігація">
+          <ul class="header__nav-list">
+            <li class="header__nav-item"><a class="header__nav-link" href="vacancies.html">Вакансії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="companies.html">Компанії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Поради</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="for-employers.html">Роботодавцям</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <div class="badge">
+            <button class="header__action-btn" aria-label="Сповіщення (2 нових)">
+              <img src="assets/icons/icon_Bell.svg" width="44" height="44" alt="" aria-hidden="true">
+            </button>
+            <span class="badge__count" aria-hidden="true">2</span>
+          </div>
+
+          <div class="header__profile-wrap" id="profile-wrap">
+            <button class="header__action-btn header__action-btn--profile"
+                    id="profile-dropdown-trigger"
+                    aria-label="Профіль"
+                    aria-expanded="false"
+                    aria-controls="profile-dropdown">
+              <span class="header__avatar-initials" aria-hidden="true">ОК</span>
+            </button>
+            <div class="header__profile-dropdown" id="profile-dropdown" hidden role="menu">
+              <a class="header__dropdown-item" href="profile.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Особистий кабінет
+              </a>
+              <a class="header__dropdown-item" href="employer.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="6" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5 6V4a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Кабінет роботодавця
+              </a>
+              <div class="header__dropdown-divider" role="separator"></div>
+              <button class="header__dropdown-item header__dropdown-item--danger" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2H3a1 1 0 00-1 1v10a1 1 0 001 1h3M10 11l3-3-3-3M13 8H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Вийти
+              </button>
+            </div>
+          </div>
+
+          <button class="header__action-btn header__action-btn--burger" id="header-burger"
+                  aria-label="Меню" aria-expanded="false" aria-controls="header-menu">
+            <img src="assets/icons/icon_Menu.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+        </div>
+
+      </div>
+      <div class="header__divider" role="separator"></div>
+      <nav class="header__menu" id="header-menu" aria-label="Мобільна навігація" hidden>
+        <ul class="header__menu-list">
+          <li class="header__menu-item"><a class="header__menu-link" href="vacancies.html">Вакансії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="companies.html">Компанії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Поради</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="for-employers.html">Роботодавцям</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ── Main ── -->
+    <main class="site-main">
+      <div class="profile-page">
+        <div class="profile-page__inner">
+
+          <!-- ════════════════════════════════════
+               SIDEBAR
+               ════════════════════════════════════ -->
+          <aside class="profile-sidebar" aria-label="Навігація кабінету">
+
+            <!-- Profile block -->
+            <div class="profile-sidebar__profile">
+              <div class="profile-sidebar__avatar-row">
+                <div class="profile-sidebar__avatar" aria-label="Аватар Олексій Коваленко">ОК</div>
+                <button class="profile-sidebar__edit-btn" aria-label="Редагувати профіль">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M11.5 2.5l2 2L5 13H3v-2L11.5 2.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="profile-sidebar__name">Олексій Коваленко</div>
+              <div class="profile-sidebar__role">Frontend Developer</div>
+              <button class="profile-sidebar__edit-link" type="button">Редагувати профіль</button>
+            </div>
+
+            <!-- Tab navigation -->
+            <nav class="profile-sidebar__nav" role="tablist" aria-orientation="vertical" aria-label="Меню кабінету">
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-dashboard"
+                      data-tab="dashboard">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="1" y="1" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="9" y="1" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="1" y="9" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="9" y="9" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                Мій кабінет
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-recommended"
+                      data-tab="recommended">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M8 1l1.8 3.6L14 5.3l-3 2.9.7 4.1L8 10.4l-3.7 1.9.7-4.1L2 5.3l4.2-.7L8 1z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                Підібрані
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-responses"
+                      data-tab="responses">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="2" width="12" height="14" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5 6h6M5 9h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Мої відгуки
+                <span class="profile-nav__badge" aria-label="3 нових">3</span>
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-saved"
+                      data-tab="saved">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 2h10v13l-5-3-5 3V2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                Збережені
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-documents"
+                      data-tab="documents">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 2h7l3 3v9H3V2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  <path d="M10 2v4h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Документи
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-cv-builder"
+                      data-tab="cv-builder">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M11.5 2.5l2 2L5 13H3v-2L11.5 2.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                Конструктор CV
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-messages"
+                      data-tab="messages">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="1" y="2" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M4 14l4-2 4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Повідомлення
+                <span class="profile-nav__badge" aria-label="2 нових">2</span>
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-complaints"
+                      data-tab="complaints">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M8 3v6M8 11v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                Скарги
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-settings"
+                      data-tab="settings">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M3.1 12.9l1.4-1.4M11.5 4.5l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Налаштування
+              </button>
+
+              <button class="profile-nav__item" role="tab"
+                      aria-selected="false" aria-controls="panel-rejected"
+                      data-tab="rejected">
+                <svg class="profile-nav__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5.5 5.5l5 5M10.5 5.5l-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Відхилені
+              </button>
+
+            </nav>
+
+            <!-- Logout -->
+            <div class="profile-sidebar__logout">
+              <button class="profile-sidebar__logout-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2H3a1 1 0 00-1 1v10a1 1 0 001 1h3M10 11l3-3-3-3M13 8H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Вийти з акаунту
+              </button>
+            </div>
+
+          </aside>
+
+          <!-- ════════════════════════════════════
+               MAIN CONTENT — Tab panels
+               ════════════════════════════════════ -->
+          <div class="profile-main">
+
+            <!-- ══════════════════════════════════
+                 TAB: Мій кабінет (Dashboard)
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-dashboard" role="tabpanel"
+                 aria-labelledby tabindex="0" data-panel="dashboard">
+
+              <h1 class="profile-main__heading">Ваш дашборд</h1>
+
+              <!-- Tracker widget -->
+              <div class="tracker-widget">
+                <div class="tracker-widget__info">
+                  <p class="tracker-widget__label">Трекер відгуків</p>
+                  <p class="tracker-widget__title">Статус ваших заявок</p>
+                  <p class="tracker-widget__desc">У вас 1 активна заявка на розгляді та 1 переглянута</p>
+                </div>
+                <button class="btn btn--primary" data-tab-link="responses" type="button">Відкрити трекер</button>
+              </div>
+
+              <!-- Stats -->
+              <div class="profile-stats">
+                <div class="profile-stat-card">
+                  <p class="profile-stat-card__label">Перегляди резюме</p>
+                  <p class="profile-stat-card__value">14</p>
+                  <p class="profile-stat-card__sub">за останній тиждень</p>
+                </div>
+                <div class="profile-stat-card">
+                  <p class="profile-stat-card__label">Запрошення на співбесіду</p>
+                  <p class="profile-stat-card__value">3</p>
+                  <p class="profile-stat-card__sub">активних запрошення</p>
+                </div>
+              </div>
+
+              <!-- Recent applications -->
+              <section class="profile-section">
+                <div class="profile-section__header">
+                  <h2 class="profile-section__title">Нещодавні відгуки</h2>
+                  <button class="btn btn--secondary btn--sm" data-tab-link="responses" type="button">Всі відгуки</button>
+                </div>
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">Senior Frontend Developer</div>
+                    <div class="application-card__company">Monobank · 10 квіт. 2024</div>
+                    <div class="tracker" style="margin-top:12px;">
+                      <span class="tracker__step tracker__step--done"><span class="tracker__dot"></span>Надіслано</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step tracker__step--done"><span class="tracker__dot"></span>Переглянуто</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step tracker__step--current"><span class="tracker__dot"></span>Співбесіда</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step"><span class="tracker__dot"></span>Рішення</span>
+                    </div>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--active">Співбесіда</span>
+                    <a class="btn btn--ghost btn--sm" href="application.html">Більше</a>
+                  </div>
+                </div>
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">Product Designer</div>
+                    <div class="application-card__company">Grammarly · 5 квіт. 2024</div>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--active">В процесі</span>
+                    <a class="btn btn--ghost btn--sm" href="application.html">Більше</a>
+                  </div>
+                </div>
+
+              </section>
+
+              <!-- Quick links -->
+              <div class="dashboard-quick-links">
+                <button class="dashboard-quick-link" data-tab-link="recommended" type="button">
+                  <svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M8 1l1.8 3.6L14 5.3l-3 2.9.7 4.1L8 10.4l-3.7 1.9.7-4.1L2 5.3l4.2-.7L8 1z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Підібрані вакансії</span>
+                </button>
+                <button class="dashboard-quick-link" data-tab-link="documents" type="button">
+                  <svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 2h7l3 3v9H3V2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M10 2v4h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Мої документи</span>
+                </button>
+                <button class="dashboard-quick-link" data-tab-link="cv-builder" type="button">
+                  <svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M11.5 2.5l2 2L5 13H3v-2L11.5 2.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Конструктор CV</span>
+                </button>
+                <button class="dashboard-quick-link" data-tab-link="settings" type="button">
+                  <svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M3.1 12.9l1.4-1.4M11.5 4.5l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                  <span>Налаштування</span>
+                </button>
+              </div>
+
+            </div><!-- /panel-dashboard -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Підібрані
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-recommended" role="tabpanel"
+                 tabindex="0" data-panel="recommended" hidden>
+
+              <h1 class="profile-main__heading">Підібрані вакансії</h1>
+              <p class="profile-main__subtitle">На основі вашого профілю та досвіду · Оновлено сьогодні</p>
+
+              <div class="profile-vacancy-list">
+
+                <article class="vacancy-card">
+                  <div class="vacancy-card__header">
+                    <div class="vacancy-card__labels">
+                      <span class="tag tag--hot">Гаряча</span>
+                      <span class="ai-match-badge">AI: 94%</span>
+                    </div>
+                    <button class="vacancy-card__save" aria-label="Зберегти вакансію">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z" stroke="currentColor" stroke-width="1.5"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <h3 class="vacancy-card__title"><a href="vacancy.html">Senior Frontend Developer</a></h3>
+                  <div class="vacancy-card__company">
+                    <a class="vacancy-card__company-link" href="company.html">Monobank</a>
+                    <span class="verified"><span class="verified__icon">✓</span></span>
+                  </div>
+                  <div class="vacancy-card__meta">
+                    <span>Київ · Гібрид</span><span>Senior</span>
+                    <span class="vacancy-card__salary">$4 000 – 6 000</span>
+                  </div>
+                  <div class="vacancy-card__footer">
+                    <span class="vacancy-card__date">Сьогодні</span>
+                    <div class="vacancy-card__actions">
+                      <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="vacancy-card">
+                  <div class="vacancy-card__header">
+                    <div class="vacancy-card__labels">
+                      <span class="ai-match-badge">AI: 88%</span>
+                    </div>
+                    <button class="vacancy-card__save" aria-label="Зберегти вакансію">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z" stroke="currentColor" stroke-width="1.5"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <h3 class="vacancy-card__title"><a href="vacancy.html">React Developer</a></h3>
+                  <div class="vacancy-card__company">
+                    <a class="vacancy-card__company-link" href="company.html">Grammarly</a>
+                    <span class="verified"><span class="verified__icon">✓</span></span>
+                  </div>
+                  <div class="vacancy-card__meta">
+                    <span>Remote</span><span>Middle</span>
+                    <span class="vacancy-card__salary">$3 000 – 4 500</span>
+                  </div>
+                  <div class="vacancy-card__footer">
+                    <span class="vacancy-card__date">1 день тому</span>
+                    <div class="vacancy-card__actions">
+                      <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="vacancy-card">
+                  <div class="vacancy-card__header">
+                    <div class="vacancy-card__labels">
+                      <span class="tag tag--recommended">Рекомендована</span>
+                      <span class="ai-match-badge">AI: 81%</span>
+                    </div>
+                    <button class="vacancy-card__save" aria-label="Зберегти вакансію">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z" stroke="currentColor" stroke-width="1.5"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <h3 class="vacancy-card__title"><a href="vacancy.html">Frontend Lead</a></h3>
+                  <div class="vacancy-card__company">
+                    <a class="vacancy-card__company-link" href="company.html">EPAM Ukraine</a>
+                  </div>
+                  <div class="vacancy-card__meta">
+                    <span>Київ · Офіс</span><span>Lead</span>
+                    <span class="vacancy-card__salary">$5 000 – 8 000</span>
+                  </div>
+                  <div class="vacancy-card__footer">
+                    <span class="vacancy-card__date">2 дні тому</span>
+                    <div class="vacancy-card__actions">
+                      <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="vacancy-card">
+                  <div class="vacancy-card__header">
+                    <div class="vacancy-card__labels">
+                      <span class="ai-match-badge">AI: 76%</span>
+                    </div>
+                    <button class="vacancy-card__save" aria-label="Зберегти вакансію">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z" stroke="currentColor" stroke-width="1.5"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <h3 class="vacancy-card__title"><a href="vacancy.html">JavaScript Engineer</a></h3>
+                  <div class="vacancy-card__company">
+                    <a class="vacancy-card__company-link" href="company.html">Ciklum</a>
+                    <span class="verified"><span class="verified__icon">✓</span></span>
+                  </div>
+                  <div class="vacancy-card__meta">
+                    <span>Remote</span><span>Senior</span>
+                    <span class="vacancy-card__salary">$4 000 – 5 500</span>
+                  </div>
+                  <div class="vacancy-card__footer">
+                    <span class="vacancy-card__date">3 дні тому</span>
+                    <div class="vacancy-card__actions">
+                      <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div><!-- /panel-recommended -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Мої відгуки
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-responses" role="tabpanel"
+                 tabindex="0" data-panel="responses" hidden>
+
+              <h1 class="profile-main__heading">Мої відгуки</h1>
+
+              <div class="profile-filter-tabs" role="tablist" aria-label="Фільтр відгуків">
+                <button class="profile-filter-tab profile-filter-tab--active" role="tab" aria-selected="true">Всі <span class="profile-filter-tab__count">5</span></button>
+                <button class="profile-filter-tab" role="tab" aria-selected="false">На розгляді <span class="profile-filter-tab__count">2</span></button>
+                <button class="profile-filter-tab" role="tab" aria-selected="false">Запрошення <span class="profile-filter-tab__count">1</span></button>
+                <button class="profile-filter-tab" role="tab" aria-selected="false">Відхилені <span class="profile-filter-tab__count">2</span></button>
+              </div>
+
+              <div class="application-list">
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">Senior Frontend Developer</div>
+                    <div class="application-card__company">Monobank · 10 квіт. 2024</div>
+                    <div class="tracker" style="margin-top:12px;">
+                      <span class="tracker__step tracker__step--done"><span class="tracker__dot"></span>Надіслано</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step tracker__step--done"><span class="tracker__dot"></span>Переглянуто</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step tracker__step--current"><span class="tracker__dot"></span>Співбесіда</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step"><span class="tracker__dot"></span>Рішення</span>
+                    </div>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--active">Співбесіда</span>
+                    <a class="btn btn--ghost btn--sm" href="application.html">Більше</a>
+                  </div>
+                </div>
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">Product Designer</div>
+                    <div class="application-card__company">Grammarly · 5 квіт. 2024</div>
+                    <div class="tracker" style="margin-top:12px;">
+                      <span class="tracker__step tracker__step--done"><span class="tracker__dot"></span>Надіслано</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step tracker__step--done"><span class="tracker__dot"></span>Переглянуто</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step tracker__step--done"><span class="tracker__dot"></span>В процесі</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step"><span class="tracker__dot"></span>Рішення</span>
+                    </div>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--active">В процесі</span>
+                    <a class="btn btn--ghost btn--sm" href="application.html">Більше</a>
+                  </div>
+                </div>
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">UX Researcher</div>
+                    <div class="application-card__company">Ajax Systems · 3 квіт. 2024</div>
+                    <div class="tracker" style="margin-top:12px;">
+                      <span class="tracker__step tracker__step--done"><span class="tracker__dot"></span>Надіслано</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step tracker__step--current"><span class="tracker__dot"></span>Переглянуто</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step"><span class="tracker__dot"></span>Співбесіда</span>
+                      <span class="tracker__line"></span>
+                      <span class="tracker__step"><span class="tracker__dot"></span>Рішення</span>
+                    </div>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--active">Переглянуто</span>
+                    <a class="btn btn--ghost btn--sm" href="application.html">Більше</a>
+                  </div>
+                </div>
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">Marketing Manager</div>
+                    <div class="application-card__company">Nova Poshta · 1 квіт. 2024</div>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--rejected">Відхилено</span>
+                    <a class="btn btn--ghost btn--sm" href="application.html">Більше</a>
+                  </div>
+                </div>
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">DevOps Engineer</div>
+                    <div class="application-card__company">Softserve · 28 бер. 2024</div>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--rejected">Відхилено</span>
+                    <a class="btn btn--ghost btn--sm" href="application.html">Більше</a>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /panel-responses -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Збережені
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-saved" role="tabpanel"
+                 tabindex="0" data-panel="saved" hidden>
+
+              <h1 class="profile-main__heading">Збережені вакансії</h1>
+
+              <div class="profile-vacancy-list">
+
+                <article class="vacancy-card">
+                  <div class="vacancy-card__header">
+                    <div class="vacancy-card__labels"><span class="tag tag--hot">Гаряча</span></div>
+                    <button class="vacancy-card__save vacancy-card__save--saved" aria-label="Видалити зі збережених">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <h3 class="vacancy-card__title"><a href="vacancy.html">Senior Frontend Developer</a></h3>
+                  <div class="vacancy-card__company">
+                    <a class="vacancy-card__company-link" href="company.html">Monobank</a>
+                    <span class="verified"><span class="verified__icon">✓</span></span>
+                  </div>
+                  <div class="vacancy-card__meta">
+                    <span>Київ · Гібрид</span><span>Senior</span>
+                    <span class="vacancy-card__salary">$4 000 – 6 000</span>
+                  </div>
+                  <div class="vacancy-card__footer">
+                    <span class="vacancy-card__date">Збережено 11 квіт.</span>
+                    <div class="vacancy-card__actions">
+                      <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="vacancy-card">
+                  <div class="vacancy-card__header">
+                    <div class="vacancy-card__labels"></div>
+                    <button class="vacancy-card__save vacancy-card__save--saved" aria-label="Видалити зі збережених">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <h3 class="vacancy-card__title"><a href="vacancy.html">DevOps Engineer</a></h3>
+                  <div class="vacancy-card__company">
+                    <a class="vacancy-card__company-link" href="company.html">EPAM Ukraine</a>
+                  </div>
+                  <div class="vacancy-card__meta">
+                    <span>Віддалено</span><span>Senior</span>
+                    <span class="vacancy-card__salary">$4 500 – 7 000</span>
+                  </div>
+                  <div class="vacancy-card__footer">
+                    <span class="vacancy-card__date">Збережено 9 квіт.</span>
+                    <div class="vacancy-card__actions">
+                      <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div><!-- /panel-saved -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Документи
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-documents" role="tabpanel"
+                 tabindex="0" data-panel="documents" hidden>
+
+              <h1 class="profile-main__heading">Документи</h1>
+
+              <!-- Uploaded files -->
+              <section class="profile-section">
+                <div class="profile-section__header">
+                  <h2 class="profile-section__title">Завантажені файли</h2>
+                </div>
+
+                <div class="resume-file">
+                  <span class="resume-file__icon">📄</span>
+                  <div class="resume-file__info">
+                    <div class="resume-file__name">resume_kovalenko_oleksii.pdf</div>
+                    <div class="resume-file__meta">Завантажено 8 квіт. 2024 · 248 КБ · PDF</div>
+                  </div>
+                  <div class="resume-file__actions">
+                    <button class="btn btn--secondary btn--sm">Оновити</button>
+                    <button class="btn btn--ghost btn--sm">Видалити</button>
+                  </div>
+                </div>
+
+                <div class="resume-file">
+                  <span class="resume-file__icon">📄</span>
+                  <div class="resume-file__info">
+                    <div class="resume-file__name">cover_letter_en.docx</div>
+                    <div class="resume-file__meta">Завантажено 2 квіт. 2024 · 18 КБ · DOCX</div>
+                  </div>
+                  <div class="resume-file__actions">
+                    <button class="btn btn--secondary btn--sm">Оновити</button>
+                    <button class="btn btn--ghost btn--sm">Видалити</button>
+                  </div>
+                </div>
+
+              </section>
+
+              <!-- Upload new -->
+              <section class="profile-section">
+                <div class="profile-section__header">
+                  <h2 class="profile-section__title">Додати документ</h2>
+                </div>
+                <label class="resume-upload" for="doc-file-input">
+                  <input class="resume-upload__input" type="file" id="doc-file-input"
+                         accept=".pdf,.docx,.doc" aria-label="Завантажити документ" />
+                  <span class="resume-upload__icon">📤</span>
+                  <span class="resume-upload__title">Перетягніть файл або оберіть</span>
+                  <span class="resume-upload__hint">PDF, DOCX, DOC · до 5 МБ</span>
+                  <span class="btn btn--secondary btn--sm" aria-hidden="true">Обрати файл</span>
+                </label>
+              </section>
+
+            </div><!-- /panel-documents -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Конструктор CV
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-cv-builder" role="tabpanel"
+                 tabindex="0" data-panel="cv-builder" hidden>
+
+              <h1 class="profile-main__heading">Конструктор CV</h1>
+              <p class="profile-main__subtitle">Заповніть форму — система згенерує ваше резюме автоматично</p>
+
+              <form class="cv-form" id="cv-form" novalidate>
+
+                <!-- Personal info -->
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Особисті дані</legend>
+                  <div class="cv-form__grid">
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-name">Ім'я та прізвище</label>
+                      <input class="cv-form__input" id="cv-name" type="text" value="Олексій Коваленко" placeholder="Ім'я Прізвище" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-role">Посада / спеціалізація</label>
+                      <input class="cv-form__input" id="cv-role" type="text" value="Frontend Developer" placeholder="Наприклад: UX Designer" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-email">Email</label>
+                      <input class="cv-form__input" id="cv-email" type="email" placeholder="email@example.com" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-phone">Телефон</label>
+                      <input class="cv-form__input" id="cv-phone" type="tel" placeholder="+380 XX XXX XX XX" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-city">Місто</label>
+                      <input class="cv-form__input" id="cv-city" type="text" placeholder="Київ" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-linkedin">LinkedIn</label>
+                      <input class="cv-form__input" id="cv-linkedin" type="url" placeholder="linkedin.com/in/username" />
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- Summary -->
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Про себе</legend>
+                  <div class="cv-form__field">
+                    <label class="cv-form__label" for="cv-summary">Короткий опис</label>
+                    <textarea class="cv-form__textarea" id="cv-summary" rows="4"
+                              placeholder="Розкажіть про свій досвід, ключові навички та цілі (2–4 речення)"></textarea>
+                  </div>
+                </fieldset>
+
+                <!-- Experience -->
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Досвід роботи</legend>
+                  <div class="cv-exp-item">
+                    <div class="cv-form__grid">
+                      <div class="cv-form__field">
+                        <label class="cv-form__label" for="cv-exp-company">Компанія</label>
+                        <input class="cv-form__input" id="cv-exp-company" type="text" placeholder="Назва компанії" />
+                      </div>
+                      <div class="cv-form__field">
+                        <label class="cv-form__label" for="cv-exp-role">Посада</label>
+                        <input class="cv-form__input" id="cv-exp-role" type="text" placeholder="Ваша посада" />
+                      </div>
+                      <div class="cv-form__field">
+                        <label class="cv-form__label" for="cv-exp-start">Початок</label>
+                        <input class="cv-form__input" id="cv-exp-start" type="month" />
+                      </div>
+                      <div class="cv-form__field">
+                        <label class="cv-form__label" for="cv-exp-end">Кінець</label>
+                        <input class="cv-form__input" id="cv-exp-end" type="month" placeholder="або поточна" />
+                      </div>
+                    </div>
+                    <div class="cv-form__field" style="margin-top:12px;">
+                      <label class="cv-form__label" for="cv-exp-desc">Опис обов'язків</label>
+                      <textarea class="cv-form__textarea" id="cv-exp-desc" rows="3"
+                                placeholder="Ключові досягнення та обов'язки"></textarea>
+                    </div>
+                  </div>
+                  <button class="cv-form__add-btn" type="button">+ Додати місце роботи</button>
+                </fieldset>
+
+                <!-- Education -->
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Освіта</legend>
+                  <div class="cv-form__grid">
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-edu-uni">Навчальний заклад</label>
+                      <input class="cv-form__input" id="cv-edu-uni" type="text" placeholder="КПІ ім. Сікорського" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-edu-degree">Ступінь / спеціальність</label>
+                      <input class="cv-form__input" id="cv-edu-degree" type="text" placeholder="Бакалавр, Інформатика" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-edu-year">Рік закінчення</label>
+                      <input class="cv-form__input" id="cv-edu-year" type="number" min="1990" max="2030" placeholder="2021" />
+                    </div>
+                  </div>
+                  <button class="cv-form__add-btn" type="button">+ Додати освіту</button>
+                </fieldset>
+
+                <!-- Skills -->
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Навички</legend>
+                  <div class="cv-form__field">
+                    <label class="cv-form__label" for="cv-skills">Технічні навички (через кому)</label>
+                    <input class="cv-form__input" id="cv-skills" type="text"
+                           placeholder="React, TypeScript, Node.js, CSS, Git" />
+                  </div>
+                </fieldset>
+
+                <!-- Languages -->
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Мови</legend>
+                  <div class="cv-form__grid">
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-lang1">Мова</label>
+                      <input class="cv-form__input" id="cv-lang1" type="text" placeholder="Англійська" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="cv-lang1-level">Рівень</label>
+                      <select class="cv-form__select" id="cv-lang1-level">
+                        <option value="">Оберіть рівень</option>
+                        <option>A1 – Beginner</option>
+                        <option>A2 – Elementary</option>
+                        <option>B1 – Intermediate</option>
+                        <option>B2 – Upper-Intermediate</option>
+                        <option>C1 – Advanced</option>
+                        <option>C2 – Proficient</option>
+                        <option>Native</option>
+                      </select>
+                    </div>
+                  </div>
+                  <button class="cv-form__add-btn" type="button">+ Додати мову</button>
+                </fieldset>
+
+                <div class="cv-form__actions">
+                  <button class="btn btn--secondary" type="button">Попередній перегляд</button>
+                  <button class="btn btn--primary" type="submit">Згенерувати PDF</button>
+                </div>
+
+              </form>
+            </div><!-- /panel-cv-builder -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Повідомлення
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-messages" role="tabpanel"
+                 tabindex="0" data-panel="messages" hidden>
+
+              <h1 class="profile-main__heading">Повідомлення</h1>
+
+              <div class="message-list">
+
+                <div class="message-item message-item--unread">
+                  <div class="message-item__avatar">MB</div>
+                  <div class="message-item__body">
+                    <div class="message-item__header">
+                      <span class="message-item__from">Monobank — HR Відділ</span>
+                      <span class="message-item__date">Сьогодні, 14:22</span>
+                    </div>
+                    <p class="message-item__preview">Запрошуємо вас на технічну співбесіду. Оберіть зручний час зі слотів нижче...</p>
+                  </div>
+                  <span class="message-item__dot" aria-label="Непрочитане"></span>
+                </div>
+
+                <div class="message-item message-item--unread">
+                  <div class="message-item__avatar">GR</div>
+                  <div class="message-item__body">
+                    <div class="message-item__header">
+                      <span class="message-item__from">Grammarly Recruiting</span>
+                      <span class="message-item__date">Вчора, 18:05</span>
+                    </div>
+                    <p class="message-item__preview">Дякуємо за відгук на вакансію Product Designer! Ваше резюме розглянуто...</p>
+                  </div>
+                  <span class="message-item__dot" aria-label="Непрочитане"></span>
+                </div>
+
+                <div class="message-item">
+                  <div class="message-item__avatar message-item__avatar--system">WH</div>
+                  <div class="message-item__body">
+                    <div class="message-item__header">
+                      <span class="message-item__from">WorkHard · Системне</span>
+                      <span class="message-item__date">8 квіт., 09:00</span>
+                    </div>
+                    <p class="message-item__preview">Ваш профіль переглянули 3 нові роботодавці за останній тиждень...</p>
+                  </div>
+                </div>
+
+                <div class="message-item">
+                  <div class="message-item__avatar">EP</div>
+                  <div class="message-item__body">
+                    <div class="message-item__header">
+                      <span class="message-item__from">EPAM Ukraine</span>
+                      <span class="message-item__date">5 квіт., 11:30</span>
+                    </div>
+                    <p class="message-item__preview">На жаль, на даному етапі ми обрали іншого кандидата. Дякуємо за участь...</p>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /panel-messages -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Скарги
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-complaints" role="tabpanel"
+                 tabindex="0" data-panel="complaints" hidden>
+
+              <h1 class="profile-main__heading">Скарги</h1>
+              <p class="profile-main__subtitle">Повідомте нам про порушення — ми розглянемо скаргу протягом 3 робочих днів.</p>
+
+              <form class="complaint-form" id="complaint-form" novalidate>
+
+                <div class="cv-form__section">
+                  <div class="cv-form__field">
+                    <label class="cv-form__label" for="complaint-type">Тип скарги</label>
+                    <select class="cv-form__select" id="complaint-type" required>
+                      <option value="">Оберіть тип</option>
+                      <option value="company">Скарга на компанію</option>
+                      <option value="vacancy">Скарга на вакансію</option>
+                      <option value="spam">Спам або шахрайство</option>
+                      <option value="other">Інше</option>
+                    </select>
+                  </div>
+
+                  <div class="cv-form__field">
+                    <label class="cv-form__label" for="complaint-target">Компанія або вакансія</label>
+                    <input class="cv-form__input" id="complaint-target" type="text"
+                           placeholder="Назва компанії або посилання на вакансію" />
+                  </div>
+
+                  <div class="cv-form__field">
+                    <label class="cv-form__label" for="complaint-text">Опис скарги</label>
+                    <textarea class="cv-form__textarea" id="complaint-text" rows="6" required
+                              placeholder="Опишіть ситуацію детально: що сталось, коли і чому вважаєте це порушенням"></textarea>
+                  </div>
+
+                  <div class="cv-form__field">
+                    <label class="cv-form__label" for="complaint-file">Докази (необов'язково)</label>
+                    <label class="complaint-upload" for="complaint-file">
+                      <input type="file" id="complaint-file" class="resume-upload__input"
+                             accept=".pdf,.jpg,.jpeg,.png,.docx" multiple />
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M10 14V6M6 10l4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="2" y="2" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                      </svg>
+                      Прикріпити файл (до 5 МБ)
+                    </label>
+                  </div>
+
+                  <div class="cv-form__actions">
+                    <button class="btn btn--primary" type="submit">Надіслати скаргу</button>
+                  </div>
+                </div>
+
+              </form>
+            </div><!-- /panel-complaints -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Налаштування
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-settings" role="tabpanel"
+                 tabindex="0" data-panel="settings" hidden>
+
+              <h1 class="profile-main__heading">Налаштування</h1>
+
+              <!-- Personal data -->
+              <form class="settings-form" novalidate>
+
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Особисті дані</legend>
+                  <div class="cv-form__grid">
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="s-name">Ім'я та прізвище</label>
+                      <input class="cv-form__input" id="s-name" type="text" value="Олексій Коваленко" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="s-email">Email</label>
+                      <input class="cv-form__input" id="s-email" type="email" value="o.kovalenko@example.com" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="s-phone">Телефон</label>
+                      <input class="cv-form__input" id="s-phone" type="tel" placeholder="+380 XX XXX XX XX" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="s-city">Місто</label>
+                      <input class="cv-form__input" id="s-city" type="text" value="Київ" />
+                    </div>
+                  </div>
+                  <div class="cv-form__actions">
+                    <button class="btn btn--primary" type="submit">Зберегти зміни</button>
+                  </div>
+                </fieldset>
+
+                <!-- Password -->
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Зміна пароля</legend>
+                  <div class="cv-form__grid">
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="s-pass-old">Поточний пароль</label>
+                      <input class="cv-form__input" id="s-pass-old" type="password" placeholder="••••••••" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="s-pass-new">Новий пароль</label>
+                      <input class="cv-form__input" id="s-pass-new" type="password" placeholder="Мінімум 8 символів" />
+                    </div>
+                    <div class="cv-form__field">
+                      <label class="cv-form__label" for="s-pass-confirm">Підтвердіть пароль</label>
+                      <input class="cv-form__input" id="s-pass-confirm" type="password" placeholder="Повторіть новий пароль" />
+                    </div>
+                  </div>
+                  <div class="cv-form__actions">
+                    <button class="btn btn--primary" type="button">Змінити пароль</button>
+                  </div>
+                </fieldset>
+
+                <!-- Notifications -->
+                <fieldset class="cv-form__section">
+                  <legend class="cv-form__section-title">Сповіщення</legend>
+                  <div class="settings-toggles">
+                    <label class="settings-toggle-row">
+                      <div class="settings-toggle-row__info">
+                        <span class="settings-toggle-row__title">Email-сповіщення про нові вакансії</span>
+                        <span class="settings-toggle-row__desc">Раз на день, тільки релевантні</span>
+                      </div>
+                      <label class="filter-toggle" style="padding:0;">
+                        <input class="filter-toggle__input" type="checkbox" checked />
+                        <span class="filter-toggle__switch" aria-hidden="true"></span>
+                      </label>
+                    </label>
+                    <label class="settings-toggle-row">
+                      <div class="settings-toggle-row__info">
+                        <span class="settings-toggle-row__title">Сповіщення про статус відгуків</span>
+                        <span class="settings-toggle-row__desc">Миттєво при зміні статусу</span>
+                      </div>
+                      <label class="filter-toggle" style="padding:0;">
+                        <input class="filter-toggle__input" type="checkbox" checked />
+                        <span class="filter-toggle__switch" aria-hidden="true"></span>
+                      </label>
+                    </label>
+                    <label class="settings-toggle-row">
+                      <div class="settings-toggle-row__info">
+                        <span class="settings-toggle-row__title">Повідомлення від роботодавців</span>
+                        <span class="settings-toggle-row__desc">Push та email</span>
+                      </div>
+                      <label class="filter-toggle" style="padding:0;">
+                        <input class="filter-toggle__input" type="checkbox" checked />
+                        <span class="filter-toggle__switch" aria-hidden="true"></span>
+                      </label>
+                    </label>
+                    <label class="settings-toggle-row">
+                      <div class="settings-toggle-row__info">
+                        <span class="settings-toggle-row__title">Маркетингові розсилки</span>
+                        <span class="settings-toggle-row__desc">Поради, новини платформи</span>
+                      </div>
+                      <label class="filter-toggle" style="padding:0;">
+                        <input class="filter-toggle__input" type="checkbox" />
+                        <span class="filter-toggle__switch" aria-hidden="true"></span>
+                      </label>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <!-- Danger zone -->
+                <fieldset class="cv-form__section cv-form__section--danger">
+                  <legend class="cv-form__section-title cv-form__section-title--danger">Небезпечна зона</legend>
+                  <p class="cv-form__danger-text">Видалення акаунту є незворотнім. Усі ваші дані, відгуки та документи будуть видалені.</p>
+                  <button class="btn btn--danger" type="button">Видалити акаунт</button>
+                </fieldset>
+
+              </form>
+            </div><!-- /panel-settings -->
+
+
+            <!-- ══════════════════════════════════
+                 TAB: Відхилені
+                 ══════════════════════════════════ -->
+            <div class="profile-panel" id="panel-rejected" role="tabpanel"
+                 tabindex="0" data-panel="rejected" hidden>
+
+              <h1 class="profile-main__heading">Відхилені заявки</h1>
+              <p class="profile-main__subtitle">Не засмучуйтесь — кожна відмова наближає вас до правильної пропозиції.</p>
+
+              <div class="application-list">
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">Marketing Manager</div>
+                    <div class="application-card__company">Nova Poshta · 1 квіт. 2024</div>
+                    <p class="application-card__note">Компанія обрала іншого кандидата.</p>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--rejected">Відхилено</span>
+                    <a class="btn btn--ghost btn--sm" href="vacancies.html" style="margin-top:8px;">Схожі вакансії</a>
+                  </div>
+                </div>
+
+                <div class="application-card">
+                  <div class="application-card__info">
+                    <div class="application-card__title">DevOps Engineer</div>
+                    <div class="application-card__company">Softserve · 28 бер. 2024</div>
+                    <p class="application-card__note">Вакансія закрита.</p>
+                  </div>
+                  <div class="application-card__side">
+                    <span class="application-card__status application-card__status--rejected">Відхилено</span>
+                    <a class="btn btn--ghost btn--sm" href="vacancies.html" style="margin-top:8px;">Схожі вакансії</a>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- /panel-rejected -->
+
+
+          </div><!-- /profile-main -->
+
+        </div>
+      </div>
+    </main>
+
+    <!-- ── Footer ── -->
+    <footer class="site-footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h3 class="footer__heading">Про WorkHard</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="about.html">Про платформу</a></li>
+            <li><a class="footer__link" href="for-employers.html">Для роботодавців</a></li>
+            <li><a class="footer__link" href="for-candidates.html">Для кандидатів</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Підтримка</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="support.html">Техпідтримка</a></li>
+            <li><a class="footer__link" href="faq.html">Найчастіші питання</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Легально</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="privacy.html">Політика конфіденційності</a></li>
+            <li><a class="footer__link" href="terms.html">Умови користування</a></li>
+            <li><a class="footer__link" href="posting-rules.html">Правила розміщення</a></li>
+          </ul>
+        </div>
+        <div class="footer__bottom">
+          <a href="index.html" class="footer__logo">Work Hard</a>
+          <p class="footer__copy">&copy; 2024 WorkHard. Усі права захищені.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ── Grid Overlay ── -->
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true">
+      <div class="grid-overlay__inner">
+        <div class="grid-overlay__col"><span class="grid-overlay__num">1</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">2</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">3</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">4</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">5</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">6</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">7</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">8</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">9</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">10</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">11</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">12</span></div>
+      </div>
+    </div>
+    <button class="grid-toggle" id="grid-toggle" aria-label="Toggle grid overlay" aria-pressed="false" title="Toggle grid (G)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1"  y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="6.25" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="11.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+      </svg>
+    </button>
+
+    <script src="scripts/components/grid-overlay.js"></script>
+    <script src="scripts/components/header.js"></script>
+    <script src="scripts/components/profile-dropdown.js"></script>
+    <script src="scripts/components/profile-tabs.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

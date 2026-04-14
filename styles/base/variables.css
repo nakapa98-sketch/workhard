@@ -1,0 +1,92 @@
+/* ─────────────────────────────────────────────────────────────────
+   DESIGN TOKENS — CSS Custom Properties
+   Define all tokens here. Reference them across the entire project.
+   ───────────────────────────────────────────────────────────────── */
+
+:root {
+
+  /* ── Breakpoints (reference only — use values in @media queries)
+     --bp-xs  : 375px
+     --bp-md  : 1024px
+     --bp-lg  : 1440px
+     --bp-xl  : 1920px
+  ────────────────────────────────────────────────────────────── */
+
+  /* ── Colors ──────────────────────────────────────────────────── */
+  --color-black      : #000000;
+  --color-white      : #FFFFFF;
+  --color-bg         : #FFFFFF;
+  --color-text       : #000000;
+  --color-text-muted : #757575;
+  --color-border     : #E0E0E0;
+  --color-surface    : #F5F5F5;
+  --color-accent     : #0052FF;
+  --color-accent-hover: #0040CC;
+  --color-danger     : #FF3B30;
+  --color-success    : #34C759;
+
+  /* ── Typography ─────────────────────────────────────────────── */
+  --font-family-base: 'HelveticaNeue', Helvetica, Arial, sans-serif;
+  /* --font-family-heading: ; */
+  /* --font-size-base   : ; */
+  /* --line-height-base : ; */
+
+  /* ── Spacing scale ───────────────────────────────────────────── */
+  /* --space-1: ; */
+  /* --space-2: ; */
+  /* --space-3: ; */
+  /* --space-4: ; */
+
+  /* ── Grid & Container ────────────────────────────────────────── */
+  --grid-columns : 3;      /* base — 375px mobile  */
+  --grid-margin  : 20px;   /* base — 375px mobile  */
+  --grid-gutter  : 20px;
+  /* --container-max-width: ; */
+
+  /* ── Z-index layers ──────────────────────────────────────────── */
+  /* --z-base   : 0;   */
+  /* --z-overlay: 100; */
+  /* --z-modal  : 200; */
+  /* --z-toast  : 300; */
+
+  /* ── Transitions ─────────────────────────────────────────────── */
+  /* --transition-base: ; */
+
+  /* ── Border radius ───────────────────────────────────────────── */
+  /* --radius-*: ; */
+
+}
+
+/* ─────────────────────────────────────────────────────────────────
+   RESPONSIVE GRID TOKENS — mobile-first overrides
+
+   Switch points (де відбувається перемикання конфігурації):
+     700px  — 3 col → 6 col   (design ref: 1024px)
+     1200px — 6 col → 12 col  (design ref: 1440px)
+     1440px — margin стає fluid: 60px → 120px
+     1920px — margin досягає максимуму 120px (design ref: 1920px)
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── 700px — switch: 3 col → 6 col ──────────────────────────── */
+@media (min-width: 700px) {
+  :root {
+    --grid-columns : 6;
+    --grid-margin  : 60px;
+  }
+}
+
+/* ── 1200px — switch: 6 col → 12 col ────────────────────────── */
+@media (min-width: 1200px) {
+  :root {
+    --grid-columns : 12;
+    /* --grid-margin stays 60px */
+  }
+}
+
+/* ── 1440px → 1920px — fluid margin 60px → 120px ────────────── */
+@media (min-width: 1440px) {
+  :root {
+    /* At 1440px: 60px  |  At 1920px: 120px  |  linear fluid   */
+    --grid-margin : clamp(60px, calc(-120px + 12.5vw), 120px);
+  }
+}

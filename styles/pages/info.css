@@ -1,0 +1,230 @@
+/* ─────────────────────────────────────────────────────────────────
+   PAGE — Informational / Footer sub-pages
+   (about, for-employers, for-candidates, support, faq,
+    privacy, terms, posting-rules)
+   ───────────────────────────────────────────────────────────────── */
+
+.info-page {
+  padding-inline: var(--grid-margin);
+  padding-block: 64px;
+}
+
+.info-page__inner {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), 1fr);
+  column-gap: var(--grid-gutter);
+}
+
+.info-page__back {
+  grid-column: 1 / -1;
+  margin-bottom: 32px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.15s;
+}
+
+.info-page__back:hover {
+  color: var(--color-black);
+}
+
+.info-page__content {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+@media (min-width: 1200px) {
+  .info-page__content {
+    grid-column: 2 / 10;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 1199px) {
+  .info-page__content {
+    grid-column: 1 / 6;
+  }
+}
+
+/* ── Hero ────────────────────────────────────────────────────── */
+
+.info-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.info-hero__label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.info-hero__title {
+  font-size: clamp(32px, 4vw, 56px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.info-hero__text {
+  font-size: 18px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  max-width: 640px;
+}
+
+/* ── Section ─────────────────────────────────────────────────── */
+
+.info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-section__title {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.info-section__text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.info-section__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 20px;
+}
+
+.info-section__list li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.info-section__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+}
+
+/* ── FAQ accordion ───────────────────────────────────────────── */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.faq-item__question {
+  width: 100%;
+  text-align: left;
+  padding: 20px 0;
+  font-family: var(--font-family-base);
+  font-size: 17px;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--color-text);
+}
+
+.faq-item__question:hover {
+  color: var(--color-text-muted);
+}
+
+.faq-item__icon {
+  font-size: 20px;
+  font-weight: 300;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.faq-item--open .faq-item__icon {
+  transform: rotate(45deg);
+}
+
+.faq-item__answer {
+  display: none;
+  padding-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+.faq-item--open .faq-item__answer {
+  display: block;
+}
+
+/* ── Support form ────────────────────────────────────────────── */
+
+.support-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+  padding: 12px 16px;
+  font-family: var(--font-family-base);
+  font-size: 15px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.15s;
+  width: 100%;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  border-color: var(--color-black);
+}
+
+.form-textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.form-file {
+  padding: 10px 0;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}

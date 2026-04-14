@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Деталі відгуку — Marketing Manager — Nova Poshta — WorkHard." />
+    <title>Відгук: Marketing Manager — WorkHard</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/pages/application.css" />
+  </head>
+  <body>
+
+    <!-- ── Header ── -->
+    <header class="site-header">
+      <div class="header__inner">
+        <div class="header__logo">
+          <a href="index.html" class="header__logo-link">Work Hard</a>
+        </div>
+        <nav class="header__nav" aria-label="Навігація">
+          <ul class="header__nav-list">
+            <li class="header__nav-item"><a class="header__nav-link" href="vacancies.html">Вакансії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="companies.html">Компанії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Поради</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="for-employers.html">Роботодавцям</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <div class="badge">
+            <button class="header__action-btn" aria-label="Сповіщення (2 нових)">
+              <img src="assets/icons/icon_Bell.svg" width="44" height="44" alt="" aria-hidden="true">
+            </button>
+            <span class="badge__count" aria-hidden="true">2</span>
+          </div>
+          <div class="header__profile-wrap" id="profile-wrap">
+            <button class="header__action-btn header__action-btn--profile"
+                    id="profile-dropdown-trigger"
+                    aria-label="Профіль"
+                    aria-expanded="false"
+                    aria-controls="profile-dropdown">
+              <span class="header__avatar-initials" aria-hidden="true">ОК</span>
+            </button>
+            <div class="header__profile-dropdown" id="profile-dropdown" hidden role="menu">
+              <a class="header__dropdown-item" href="profile.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Особистий кабінет
+              </a>
+              <a class="header__dropdown-item" href="employer.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="6" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5 6V4a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Кабінет роботодавця
+              </a>
+              <div class="header__dropdown-divider" role="separator"></div>
+              <button class="header__dropdown-item header__dropdown-item--danger" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2H3a1 1 0 00-1 1v10a1 1 0 001 1h3M10 11l3-3-3-3M13 8H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Вийти
+              </button>
+            </div>
+          </div>
+          <button class="header__action-btn header__action-btn--burger" id="header-burger"
+                  aria-label="Меню" aria-expanded="false" aria-controls="header-menu">
+            <img src="assets/icons/icon_Menu.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+        </div>
+      </div>
+      <div class="header__divider" role="separator"></div>
+      <nav class="header__menu" id="header-menu" aria-label="Мобільна навігація" hidden>
+        <ul class="header__menu-list">
+          <li class="header__menu-item"><a class="header__menu-link" href="vacancies.html">Вакансії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="companies.html">Компанії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Поради</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="for-employers.html">Роботодавцям</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ── Main ── -->
+    <main class="site-main">
+      <div class="app-page">
+
+        <!-- ════════════════════════════════════
+             HERO — Vacancy + status info
+             ════════════════════════════════════ -->
+        <div class="app-hero">
+          <div class="app-hero__inner">
+
+            <a class="app-back" href="profile.html#responses">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Назад до відгуків
+            </a>
+
+            <div class="app-hero__body">
+              <div class="app-hero__left">
+                <h1 class="app-hero__title">Marketing Manager</h1>
+                <div class="app-hero__company">
+                  <a class="app-hero__company-link" href="company.html">Nova Poshta</a>
+                  <span class="verified" aria-label="Верифікована компанія">
+                    <span class="verified__icon">✓</span>
+                  </span>
+                </div>
+                <div class="app-hero__meta">
+                  <span class="app-hero__meta-item">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                      <path d="M7 1a4 4 0 00-4 4c0 3 4 8 4 8s4-5 4-8a4 4 0 00-4-4z" stroke="currentColor" stroke-width="1.3"/>
+                      <circle cx="7" cy="5" r="1.5" stroke="currentColor" stroke-width="1.3"/>
+                    </svg>
+                    Харків · Гібрид
+                  </span>
+                  <span class="app-hero__meta-item">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                      <circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M7 4v3l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                    </svg>
+                    Відгук: 1 квітня 2024
+                  </span>
+                  <span class="app-hero__meta-item">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                      <path d="M2 7h10M2 4h10M2 10h6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                    </svg>
+                    Завершено: 5 квітня 2024
+                  </span>
+                  <span class="app-hero__meta-item">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                      <circle cx="7" cy="4" r="2.5" stroke="currentColor" stroke-width="1.3"/>
+                      <path d="M2 13c0-2.8 2.2-5 5-5s5 2.2 5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                    </svg>
+                    127 кандидатів
+                  </span>
+                </div>
+              </div>
+
+              <div class="app-status">
+                <span class="app-status__badge app-status__badge--rejected">Відхилено</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ════════════════════════════════════
+             TAB BAR
+             ════════════════════════════════════ -->
+        <div class="app-tabs" role="tablist" aria-label="Розділи відгуку">
+          <div class="app-tabs__inner">
+
+            <button class="app-tab" role="tab" aria-selected="false"
+                    aria-controls="panel-details" data-tab="details">
+              Деталі заявки
+            </button>
+
+            <button class="app-tab" role="tab" aria-selected="false"
+                    aria-controls="panel-documents" data-tab="documents">
+              Документи
+            </button>
+
+            <button class="app-tab" role="tab" aria-selected="false"
+                    aria-controls="panel-questions" data-tab="questions">
+              Питання роботодавця
+            </button>
+
+            <button class="app-tab" role="tab" aria-selected="false"
+                    aria-controls="panel-vacancy-desc" data-tab="vacancy-desc">
+              Опис вакансії
+            </button>
+
+            <button class="app-tab" role="tab" aria-selected="false"
+                    aria-controls="panel-company-info" data-tab="company-info">
+              Про компанію
+            </button>
+
+          </div>
+        </div>
+
+        <!-- ════════════════════════════════════
+             CONTENT — panels
+             ════════════════════════════════════ -->
+        <div class="app-content">
+          <div class="app-content__inner">
+
+            <!-- ══════════════════════════════
+                 PANEL: Деталі заявки
+                 ══════════════════════════════ -->
+            <div class="app-panel" id="panel-details" role="tabpanel"
+                 tabindex="0" data-panel="details" hidden>
+
+              <div>
+                <h2 class="app-panel__section-title">Хронологія заявки</h2>
+              </div>
+
+              <!-- Vertical timeline -->
+              <div class="app-timeline" aria-label="Статуси заявки">
+
+                <!-- Step 1: Надіслано -->
+                <div class="app-timeline__item app-timeline__item--done">
+                  <div class="app-timeline__marker">
+                    <div class="app-timeline__dot">
+                      <!-- checkmark -->
+                      <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+                        <path d="M2 5l2.5 2.5L8 3" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </div>
+                    <div class="app-timeline__connector"></div>
+                  </div>
+                  <div class="app-timeline__content">
+                    <time class="app-timeline__date" datetime="2024-04-01">1 квітня 2024</time>
+                    <h3 class="app-timeline__title">Заявка доставлена роботодавцю</h3>
+                    <p class="app-timeline__desc">Ваша заявка успішно надіслана та доставлена HR-відділу компанії Nova Poshta. Середній час відповіді компанії — 3–5 робочих днів.</p>
+                  </div>
+                </div>
+
+                <!-- Step 2: Переглянуто -->
+                <div class="app-timeline__item app-timeline__item--done">
+                  <div class="app-timeline__marker">
+                    <div class="app-timeline__dot">
+                      <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+                        <path d="M2 5l2.5 2.5L8 3" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </div>
+                    <div class="app-timeline__connector"></div>
+                  </div>
+                  <div class="app-timeline__content">
+                    <time class="app-timeline__date" datetime="2024-04-03">3 квітня 2024</time>
+                    <h3 class="app-timeline__title">Заявку переглянуто</h3>
+                    <p class="app-timeline__desc">Роботодавець ознайомився з вашим профілем та резюме. Ваша кандидатура перейшла до наступного етапу розгляду.</p>
+                  </div>
+                </div>
+
+                <!-- Step 3: Відхилено -->
+                <div class="app-timeline__item app-timeline__item--rejected">
+                  <div class="app-timeline__marker">
+                    <div class="app-timeline__dot">
+                      <!-- X mark -->
+                      <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+                        <path d="M3 3l4 4M7 3L3 7" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                      </svg>
+                    </div>
+                    <!-- no connector — last step -->
+                  </div>
+                  <div class="app-timeline__content">
+                    <time class="app-timeline__date" datetime="2024-04-05">5 квітня 2024</time>
+                    <h3 class="app-timeline__title">Відхилено</h3>
+                    <p class="app-timeline__desc">На жаль, на цьому етапі ваша кандидатура не відповідає поточним вимогам позиції.</p>
+                    <div class="app-timeline__reason">
+                      <p class="app-timeline__reason-label">Причина відмови</p>
+                      <p class="app-timeline__reason-text">Компанія шукає кандидата з досвідом від 3 років у FMCG або e-commerce секторі. Ваш профіль має сильний цифровий маркетинговий бекграунд, однак наразі нам потрібен фахівець із підтвердженим галузевим досвідом у логістиці та роздрібній торгівлі.</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div><!-- /app-timeline -->
+
+              <!-- CTA — Similar vacancies -->
+              <div class="app-similar">
+                <div>
+                  <p class="app-similar__title">Не зупиняйтесь</p>
+                  <p class="app-similar__text">Ми знайшли схожі вакансії, які можуть вам підійти.</p>
+                </div>
+                <a class="btn btn--primary" href="vacancies.html?category=marketing">Переглянути вакансії</a>
+              </div>
+
+            </div><!-- /panel-details -->
+
+
+            <!-- ══════════════════════════════
+                 PANEL: Документи
+                 ══════════════════════════════ -->
+            <div class="app-panel" id="panel-documents" role="tabpanel"
+                 tabindex="0" data-panel="documents" hidden>
+
+              <div>
+                <h2 class="app-panel__section-title">Надіслані документи</h2>
+              </div>
+
+              <div class="app-doc-list">
+
+                <!-- PDF CV -->
+                <div class="app-doc-item">
+                  <div class="app-doc-item__icon">PDF</div>
+                  <div class="app-doc-item__info">
+                    <div class="app-doc-item__name">resume_kovalenko_oleksii.pdf</div>
+                    <div class="app-doc-item__meta">248 КБ · Надіслано 1 квіт. 2024 · PDF-файл</div>
+                  </div>
+                  <div class="app-doc-item__actions">
+                    <a class="btn btn--secondary btn--sm" href="#">Переглянути</a>
+                    <a class="btn btn--ghost btn--sm" href="#" download>Завантажити</a>
+                  </div>
+                </div>
+
+                <!-- Generated CV from platform -->
+                <div class="app-doc-item">
+                  <div class="app-doc-item__icon">CV</div>
+                  <div class="app-doc-item__info">
+                    <div class="app-doc-item__name">
+                      CV WorkHard — Коваленко Олексій
+                      <span class="app-doc-item__badge">Згенеровано</span>
+                    </div>
+                    <div class="app-doc-item__meta">Створено через Конструктор CV · Надіслано 1 квіт. 2024 · PDF-файл</div>
+                  </div>
+                  <div class="app-doc-item__actions">
+                    <a class="btn btn--secondary btn--sm" href="profile.html#cv-builder">Переглянути</a>
+                    <a class="btn btn--ghost btn--sm" href="#" download>Завантажити</a>
+                  </div>
+                </div>
+
+                <!-- Cover letter -->
+                <div class="app-doc-item">
+                  <div class="app-doc-item__icon">DOC</div>
+                  <div class="app-doc-item__info">
+                    <div class="app-doc-item__name">cover_letter_marketing.docx</div>
+                    <div class="app-doc-item__meta">18 КБ · Надіслано 1 квіт. 2024 · Word-документ</div>
+                  </div>
+                  <div class="app-doc-item__actions">
+                    <a class="btn btn--secondary btn--sm" href="#">Переглянути</a>
+                    <a class="btn btn--ghost btn--sm" href="#" download>Завантажити</a>
+                  </div>
+                </div>
+
+              </div>
+
+            </div><!-- /panel-documents -->
+
+
+            <!-- ══════════════════════════════
+                 PANEL: Питання роботодавця
+                 ══════════════════════════════ -->
+            <div class="app-panel" id="panel-questions" role="tabpanel"
+                 tabindex="0" data-panel="questions" hidden>
+
+              <div>
+                <h2 class="app-panel__section-title">Питання від роботодавця</h2>
+              </div>
+
+              <div class="app-qa-list">
+
+                <div class="app-qa-item">
+                  <p class="app-qa-item__number">Питання 1</p>
+                  <h3 class="app-qa-item__question">Чому ви хочете працювати у Nova Poshta?</h3>
+                  <div class="app-qa-item__answer">
+                    <p class="app-qa-item__answer-label">Ваша відповідь</p>
+                    Nova Poshta є лідером ринку логістики в Україні і компанією з потужним брендом. Мене приваблює масштаб операцій — можливість впливати на маркетингову стратегію компанії, яка щодня взаємодіє з мільйонами клієнтів. Хочу застосувати свій досвід у digital-маркетингу та brand-комунікаціях у середовищі, де рішення мають реальний, відчутний вплив.
+                  </div>
+                </div>
+
+                <div class="app-qa-item">
+                  <p class="app-qa-item__number">Питання 2</p>
+                  <h3 class="app-qa-item__question">Опишіть ваш ключовий досягнення у сфері маркетингу за останні 2 роки.</h3>
+                  <div class="app-qa-item__answer">
+                    <p class="app-qa-item__answer-label">Ваша відповідь</p>
+                    За 18 місяців роботи на попередньому місці збільшив органічний трафік сайту на 45% через SEO-оптимізацію та контент-стратегію. Запустив 3 кампанії у соцмережах (Instagram, Facebook) із загальним охопленням 1.2M і ROAS >3.2. Також розробив та впровадив систему email-автоматизації, яка підвищила відкриваність листів з 18% до 27%.
+                  </div>
+                </div>
+
+                <div class="app-qa-item">
+                  <p class="app-qa-item__number">Питання 3</p>
+                  <h3 class="app-qa-item__question">Який ваш досвід роботи з великими логістичними або FMCG-компаніями?</h3>
+                  <div class="app-qa-item__answer">
+                    <p class="app-qa-item__answer-label">Ваша відповідь</p>
+                    Безпосереднього досвіду в логістиці у мене немає, однак я мав справу з FMCG-сегментом під час ведення клієнтських проектів у маркетинговій агенції. Один із проектів — просування бренду споживчих товарів із дистрибуцією через 1200 точок продажу. Готовий поглиблювати галузеві знання та швидко адаптуватись.
+                  </div>
+                </div>
+
+              </div>
+
+            </div><!-- /panel-questions -->
+
+
+            <!-- ══════════════════════════════
+                 PANEL: Опис вакансії
+                 ══════════════════════════════ -->
+            <div class="app-panel" id="panel-vacancy-desc" role="tabpanel"
+                 tabindex="0" data-panel="vacancy-desc" hidden>
+
+              <div class="app-vacancy-block">
+
+                <div class="app-vacancy-block__header">
+                  <h2 class="app-vacancy-block__title">Marketing Manager</h2>
+                  <div class="app-vacancy-block__meta">
+                    <span>Nova Poshta</span>
+                    <span>Харків · Гібрид</span>
+                    <span>Middle / Senior</span>
+                    <span>$2 000 – 3 500</span>
+                    <span>Повна зайнятість</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="app-vacancy-block__section-title">Про вакансію</h3>
+                  <p class="app-vacancy-block__text">
+                    Nova Poshta — найбільша приватна поштова та кур'єрська компанія України. Ми шукаємо досвідченого Marketing Manager, який приєднається до нашої маркетингової команди у Харкові та допоможе розвивати бренд на регіональному та національному рівні.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 class="app-vacancy-block__section-title">Обов'язки</h3>
+                  <ul class="app-vacancy-block__list">
+                    <li class="app-vacancy-block__list-item">Розробка та реалізація маркетингової стратегії компанії на регіональному рівні</li>
+                    <li class="app-vacancy-block__list-item">Управління digital-кампаніями: SEO, PPC, SMM, email-маркетинг</li>
+                    <li class="app-vacancy-block__list-item">Аналіз ринку, конкурентів та ефективності маркетингових активностей</li>
+                    <li class="app-vacancy-block__list-item">Взаємодія з агентствами та підрядниками, контроль якості матеріалів</li>
+                    <li class="app-vacancy-block__list-item">Формування бюджету та звітування перед керівництвом</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 class="app-vacancy-block__section-title">Вимоги</h3>
+                  <ul class="app-vacancy-block__list">
+                    <li class="app-vacancy-block__list-item">Від 3 років досвіду у маркетингу (FMCG, e-commerce або логістика — перевага)</li>
+                    <li class="app-vacancy-block__list-item">Досвід управління рекламними бюджетами від $10 000/місяць</li>
+                    <li class="app-vacancy-block__list-item">Впевнені знання Google Analytics, Meta Ads, Google Ads</li>
+                    <li class="app-vacancy-block__list-item">Аналітичне мислення, вміння працювати з даними</li>
+                    <li class="app-vacancy-block__list-item">Англійська — Upper-Intermediate та вище</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 class="app-vacancy-block__section-title">Умови</h3>
+                  <ul class="app-vacancy-block__list">
+                    <li class="app-vacancy-block__list-item">Гібридний формат роботи: офіс у Харкові 3 дні на тиждень</li>
+                    <li class="app-vacancy-block__list-item">Конкурентна заробітна плата $2 000 – 3 500 залежно від досвіду</li>
+                    <li class="app-vacancy-block__list-item">Медичне страхування, корпоративний телефон</li>
+                    <li class="app-vacancy-block__list-item">24 дні відпустки на рік</li>
+                    <li class="app-vacancy-block__list-item">Навчання та розвиток за рахунок компанії</li>
+                  </ul>
+                </div>
+
+                <div style="padding-top: 8px;">
+                  <a class="btn btn--secondary" href="vacancy.html">Переглянути актуальну вакансію</a>
+                </div>
+
+              </div>
+
+            </div><!-- /panel-vacancy-desc -->
+
+
+            <!-- ══════════════════════════════
+                 PANEL: Про компанію
+                 ══════════════════════════════ -->
+            <div class="app-panel" id="panel-company-info" role="tabpanel"
+                 tabindex="0" data-panel="company-info" hidden>
+
+              <div>
+                <h2 class="app-panel__section-title">Про компанію</h2>
+              </div>
+
+              <div class="app-company-card">
+
+                <div class="app-company-card__header">
+                  <div class="app-company-card__logo">NP</div>
+                  <div>
+                    <div class="app-company-card__name">
+                      Nova Poshta
+                      <span class="verified" aria-label="Верифікована компанія">
+                        <span class="verified__icon">✓</span>
+                      </span>
+                    </div>
+                    <div class="app-company-card__industry">Логістика та транспорт</div>
+                  </div>
+                </div>
+
+                <div class="app-company-card__body">
+
+                  <div class="app-company-card__stats">
+                    <div class="app-company-card__stat">
+                      <span class="app-company-card__stat-value">70 000+</span>
+                      <span class="app-company-card__stat-label">Співробітників</span>
+                    </div>
+                    <div class="app-company-card__stat">
+                      <span class="app-company-card__stat-value">2001</span>
+                      <span class="app-company-card__stat-label">Рік заснування</span>
+                    </div>
+                    <div class="app-company-card__stat">
+                      <span class="app-company-card__stat-value">8 000+</span>
+                      <span class="app-company-card__stat-label">Відділень</span>
+                    </div>
+                    <div class="app-company-card__stat">
+                      <span class="app-company-card__stat-value">47</span>
+                      <span class="app-company-card__stat-label">Відкритих вакансій</span>
+                    </div>
+                  </div>
+
+                  <p class="app-company-card__desc">
+                    Nova Poshta — найбільша приватна поштово-логістична компанія України. Щодня компанія обробляє понад 450 000 відправлень і надає послуги понад 25 мільйонам клієнтів. Мережа налічує понад 8 000 відділень та 5 000 поштоматів по всій країні. Nova Poshta також активно розвивається на міжнародному ринку, охоплюючи понад 200 країн.
+                  </p>
+
+                </div>
+
+                <div class="app-company-card__footer">
+                  <a class="btn btn--primary" href="company.html">Перейти на сторінку компанії</a>
+                </div>
+
+              </div>
+
+            </div><!-- /panel-company-info -->
+
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- ── Footer ── -->
+    <footer class="site-footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h3 class="footer__heading">Про WorkHard</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="about.html">Про платформу</a></li>
+            <li><a class="footer__link" href="for-employers.html">Для роботодавців</a></li>
+            <li><a class="footer__link" href="for-candidates.html">Для кандидатів</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Підтримка</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="support.html">Техпідтримка</a></li>
+            <li><a class="footer__link" href="faq.html">Найчастіші питання</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Легально</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="privacy.html">Політика конфіденційності</a></li>
+            <li><a class="footer__link" href="terms.html">Умови користування</a></li>
+            <li><a class="footer__link" href="posting-rules.html">Правила розміщення</a></li>
+          </ul>
+        </div>
+        <div class="footer__bottom">
+          <a href="index.html" class="footer__logo">Work Hard</a>
+          <p class="footer__copy">&copy; 2024 WorkHard. Усі права захищені.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ── Grid Overlay ── -->
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true">
+      <div class="grid-overlay__inner">
+        <div class="grid-overlay__col"><span class="grid-overlay__num">1</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">2</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">3</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">4</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">5</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">6</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">7</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">8</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">9</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">10</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">11</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">12</span></div>
+      </div>
+    </div>
+    <button class="grid-toggle" id="grid-toggle" aria-label="Toggle grid overlay" aria-pressed="false" title="Toggle grid (G)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1"  y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="6.25" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="11.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+      </svg>
+    </button>
+
+    <script src="scripts/components/grid-overlay.js"></script>
+    <script src="scripts/components/header.js"></script>
+    <script src="scripts/components/profile-dropdown.js"></script>
+    <script src="scripts/components/profile-tabs.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

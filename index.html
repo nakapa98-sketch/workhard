@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="WorkHard — розумний пошук роботи. Верифіковані компанії, AI-підбір та швидкий відгук." />
+    <title>WorkHard — Твоя ідеальна робота починається тут</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/pages/index.css" />
+  </head>
+  <body>
+
+    <!-- ── Header ── -->
+    <header class="site-header">
+      <div class="header__inner">
+        <div class="header__logo">
+          <a href="index.html" class="header__logo-link">Work Hard</a>
+        </div>
+        <nav class="header__nav" aria-label="Навігація">
+          <ul class="header__nav-list">
+            <li class="header__nav-item"><a class="header__nav-link" href="vacancies.html">Вакансії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="companies.html">Компанії</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Поради</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="for-employers.html">Роботодавцям</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="header__action-btn" aria-label="Сповіщення">
+            <img src="assets/icons/icon_Bell.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+          <div class="header__profile-wrap" id="profile-wrap">
+            <button class="header__action-btn header__action-btn--profile"
+                    id="profile-dropdown-trigger"
+                    aria-label="Профіль"
+                    aria-expanded="false"
+                    aria-controls="profile-dropdown">
+              <img src="assets/icons/icon_User%20Circle.svg" width="44" height="44" alt="" aria-hidden="true">
+            </button>
+            <div class="header__profile-dropdown" id="profile-dropdown" hidden role="menu">
+              <a class="header__dropdown-item" href="profile.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Особистий кабінет
+              </a>
+              <a class="header__dropdown-item" href="employer.html" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="2" y="6" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M5 6V4a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Кабінет роботодавця
+              </a>
+              <div class="header__dropdown-divider" role="separator"></div>
+              <button class="header__dropdown-item header__dropdown-item--danger" role="menuitem">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2H3a1 1 0 00-1 1v10a1 1 0 001 1h3M10 11l3-3-3-3M13 8H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Вийти
+              </button>
+            </div>
+          </div>
+          <button class="header__action-btn header__action-btn--burger" id="header-burger"
+                  aria-label="Меню" aria-expanded="false" aria-controls="header-menu">
+            <img src="assets/icons/icon_Menu.svg" width="44" height="44" alt="" aria-hidden="true">
+          </button>
+        </div>
+      </div>
+      <div class="header__divider" role="separator"></div>
+      <nav class="header__menu" id="header-menu" aria-label="Мобільна навігація" hidden>
+        <ul class="header__menu-list">
+          <li class="header__menu-item"><a class="header__menu-link" href="vacancies.html">Вакансії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="companies.html">Компанії</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Поради</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="for-employers.html">Роботодавцям</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="site-main">
+
+      <!-- ── Секція 2: Hero ── -->
+      <section class="hero" aria-label="Пошук роботи">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <h1 class="hero__title">Твоя ідеальна<br>робота починається тут</h1>
+            <p class="hero__subtitle">Розумний пошук, верифіковані компанії та швидкий відгук на основі твого профілю.</p>
+          </div>
+          <div class="hero__search">
+            <form class="search-bar" role="search" action="vacancies.html" method="get">
+              <div class="search-bar__field">
+                <input class="search-bar__input" type="text" name="q"
+                       placeholder="Посада, компанія або навичка" autocomplete="off" />
+              </div>
+              <div class="search-bar__field">
+                <input class="search-bar__input" type="text" name="location"
+                       placeholder="Місто або регіон" autocomplete="off" />
+              </div>
+              <div class="search-bar__actions">
+                <button class="search-bar__btn-filter" type="button"
+                        id="filter-drawer-trigger"
+                        aria-label="Відкрити фільтри"
+                        aria-expanded="false"
+                        aria-controls="filter-drawer">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M2 4h12M4 8h8M6 12h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                  Фільтри
+                </button>
+                <button class="search-bar__btn-search" type="submit">Знайти</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Секція 3: Популярні напрямки ── -->
+      <section class="directions" aria-label="Популярні напрямки">
+        <div class="directions__header">
+          <h2 class="section-title">Популярні напрямки</h2>
+          <a class="section-link" href="vacancies.html">Всі вакансії →</a>
+        </div>
+        <div class="directions__track" role="list">
+          <a class="direction-chip" href="vacancies.html?category=it" role="listitem">
+            <span class="direction-chip__name">IT та розробка</span>
+            <span class="direction-chip__count">18 420 вакансій</span>
+          </a>
+          <a class="direction-chip" href="vacancies.html?category=design" role="listitem">
+            <span class="direction-chip__name">Дизайн</span>
+            <span class="direction-chip__count">3 210 вакансій</span>
+          </a>
+          <a class="direction-chip" href="vacancies.html?category=marketing" role="listitem">
+            <span class="direction-chip__name">Маркетинг</span>
+            <span class="direction-chip__count">5 890 вакансій</span>
+          </a>
+          <a class="direction-chip" href="vacancies.html?category=sales" role="listitem">
+            <span class="direction-chip__name">Продажі</span>
+            <span class="direction-chip__count">7 340 вакансій</span>
+          </a>
+          <a class="direction-chip" href="vacancies.html?category=finance" role="listitem">
+            <span class="direction-chip__name">Фінанси та бухгалтерія</span>
+            <span class="direction-chip__count">4 120 вакансій</span>
+          </a>
+          <a class="direction-chip" href="vacancies.html?category=hr" role="listitem">
+            <span class="direction-chip__name">HR та рекрутинг</span>
+            <span class="direction-chip__count">2 670 вакансій</span>
+          </a>
+          <a class="direction-chip" href="vacancies.html?category=operations" role="listitem">
+            <span class="direction-chip__name">Операційний менеджмент</span>
+            <span class="direction-chip__count">3 850 вакансій</span>
+          </a>
+          <a class="direction-chip" href="vacancies.html?category=legal" role="listitem">
+            <span class="direction-chip__name">Юриспруденція</span>
+            <span class="direction-chip__count">1 980 вакансій</span>
+          </a>
+          <a class="direction-chip" href="vacancies.html?category=logistics" role="listitem">
+            <span class="direction-chip__name">Логістика</span>
+            <span class="direction-chip__count">2 440 вакансій</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ── Секція 4: Гарячі вакансії ── -->
+      <section class="directions" style="border-top: 1px solid var(--color-border);" aria-label="Гарячі вакансії">
+        <div class="directions__header">
+          <h2 class="section-title">Гарячі вакансії</h2>
+          <a class="section-link" href="vacancies.html">Всі вакансії →</a>
+        </div>
+        <div class="hot-vacancies-grid">
+
+          <article class="vacancy-card">
+            <div class="vacancy-card__header">
+              <div class="vacancy-card__labels">
+                <span class="tag tag--hot">Гаряча</span>
+              </div>
+              <button class="vacancy-card__save" aria-label="Зберегти вакансію">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </button>
+            </div>
+            <h3 class="vacancy-card__title"><a href="vacancy.html">Senior Frontend Developer</a></h3>
+            <div class="vacancy-card__company">
+              <a class="vacancy-card__company-link" href="company.html">Monobank</a>
+              <span class="verified"><span class="verified__icon">✓</span></span>
+            </div>
+            <div class="vacancy-card__meta">
+              <span>Київ · Гібрид</span>
+              <span>Senior</span>
+              <span class="vacancy-card__salary">$4 000 – 6 000</span>
+            </div>
+            <div class="vacancy-card__footer">
+              <span class="vacancy-card__date">Сьогодні</span>
+              <div class="vacancy-card__actions">
+                <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="vacancy-card">
+            <div class="vacancy-card__header">
+              <div class="vacancy-card__labels">
+                <span class="tag tag--recommended">Рекомендована</span>
+              </div>
+              <button class="vacancy-card__save" aria-label="Зберегти вакансію">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </button>
+            </div>
+            <h3 class="vacancy-card__title"><a href="vacancy.html">Product Designer</a></h3>
+            <div class="vacancy-card__company">
+              <a class="vacancy-card__company-link" href="company.html">Grammarly</a>
+              <span class="verified"><span class="verified__icon">✓</span></span>
+            </div>
+            <div class="vacancy-card__meta">
+              <span>Київ · Офіс</span>
+              <span>Middle</span>
+              <span class="vacancy-card__salary">$2 500 – 3 500</span>
+            </div>
+            <div class="vacancy-card__footer">
+              <span class="vacancy-card__date">2 дні тому</span>
+              <div class="vacancy-card__actions">
+                <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="vacancy-card vacancy-card--viewed">
+            <div class="vacancy-card__header">
+              <div class="vacancy-card__labels">
+                <span class="tag tag--viewed">Переглянуто</span>
+              </div>
+              <button class="vacancy-card__save vacancy-card__save--saved" aria-label="Збережено">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z"/>
+                </svg>
+              </button>
+            </div>
+            <h3 class="vacancy-card__title"><a href="vacancy.html">Marketing Manager</a></h3>
+            <div class="vacancy-card__company">
+              <a class="vacancy-card__company-link" href="company.html">Nova Poshta</a>
+              <span class="verified"><span class="verified__icon">✓</span></span>
+            </div>
+            <div class="vacancy-card__meta">
+              <span>Харків · Гібрид</span>
+              <span>Middle</span>
+              <span class="vacancy-card__salary">$1 800 – 2 500</span>
+            </div>
+            <div class="vacancy-card__footer">
+              <span class="vacancy-card__date">3 дні тому</span>
+              <div class="vacancy-card__actions">
+                <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="vacancy-card">
+            <div class="vacancy-card__header">
+              <div class="vacancy-card__labels"></div>
+              <button class="vacancy-card__save" aria-label="Зберегти вакансію">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 16l-7-7a4 4 0 015.7-5.6L10 4.6l1.3-1.2A4 4 0 0117 9l-7 7z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </button>
+            </div>
+            <h3 class="vacancy-card__title"><a href="vacancy.html">DevOps Engineer</a></h3>
+            <div class="vacancy-card__company">
+              <a class="vacancy-card__company-link" href="company.html">EPAM Ukraine</a>
+            </div>
+            <div class="vacancy-card__meta">
+              <span>Віддалено</span>
+              <span>Senior</span>
+              <span class="vacancy-card__salary">$4 500 – 7 000</span>
+            </div>
+            <div class="vacancy-card__footer">
+              <span class="vacancy-card__date">Сьогодні</span>
+              <div class="vacancy-card__actions">
+                <a class="btn btn--secondary btn--sm" href="vacancy.html">Відгукнутися</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ── Секція 5: Компанії ── -->
+      <section class="directions" style="border-top: 1px solid var(--color-border);" aria-label="Компанії на платформі">
+        <div class="directions__header">
+          <h2 class="section-title">Компанії на платформі</h2>
+          <a class="section-link" href="companies.html">Всі компанії →</a>
+        </div>
+        <div class="companies-strip">
+          <a class="company-strip-card" href="company.html">
+            <div class="company-strip-card__logo">MB</div>
+            <div>
+              <div class="company-strip-card__name">Monobank</div>
+              <div class="company-strip-card__industry">Фінтех · 42 вакансії</div>
+            </div>
+          </a>
+          <a class="company-strip-card" href="company.html">
+            <div class="company-strip-card__logo">GR</div>
+            <div>
+              <div class="company-strip-card__name">Grammarly</div>
+              <div class="company-strip-card__industry">EdTech · 28 вакансій</div>
+            </div>
+          </a>
+          <a class="company-strip-card" href="company.html">
+            <div class="company-strip-card__logo">NP</div>
+            <div>
+              <div class="company-strip-card__name">Nova Poshta</div>
+              <div class="company-strip-card__industry">Логістика · 67 вакансій</div>
+            </div>
+          </a>
+          <a class="company-strip-card" href="company.html">
+            <div class="company-strip-card__logo">EP</div>
+            <div>
+              <div class="company-strip-card__name">EPAM Ukraine</div>
+              <div class="company-strip-card__industry">IT-аутсорс · 115 вакансій</div>
+            </div>
+          </a>
+          <a class="company-strip-card" href="company.html">
+            <div class="company-strip-card__logo">GL</div>
+            <div>
+              <div class="company-strip-card__name">GlobalLogic</div>
+              <div class="company-strip-card__industry">IT-аутсорс · 89 вакансій</div>
+            </div>
+          </a>
+          <a class="company-strip-card" href="company.html">
+            <div class="company-strip-card__logo">PB</div>
+            <div>
+              <div class="company-strip-card__name">PrivatBank</div>
+              <div class="company-strip-card__industry">Банкінг · 54 вакансії</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ── Секція 6: Поради ── -->
+      <section class="directions" style="border-top: 1px solid var(--color-border);" aria-label="Корисні поради">
+        <div class="directions__header">
+          <h2 class="section-title">Корисні поради</h2>
+          <a class="section-link" href="#">Всі поради →</a>
+        </div>
+        <div class="tips-grid">
+
+          <a class="article-card" href="article.html">
+            <span class="article-card__category">Резюме</span>
+            <h3 class="article-card__title">Як скласти резюме, яке читатимуть більше 10 секунд</h3>
+            <p class="article-card__excerpt">Рекрутери витрачають у середньому 7 секунд на перший перегляд резюме. Розповідаємо, що має бути на першому екрані.</p>
+            <div class="article-card__footer">
+              <span class="article-card__date">10 квіт. 2024</span>
+              <span class="article-card__read-more">Читати →</span>
+            </div>
+          </a>
+
+          <a class="article-card" href="article.html">
+            <span class="article-card__category">Співбесіда</span>
+            <h3 class="article-card__title">5 питань, які варто поставити роботодавцю на співбесіді</h3>
+            <p class="article-card__excerpt">Питання від кандидата — це теж частина оцінки. Дізнайтесь, що запитати, щоб справити враження і дізнатися більше про компанію.</p>
+            <div class="article-card__footer">
+              <span class="article-card__date">5 квіт. 2024</span>
+              <span class="article-card__read-more">Читати →</span>
+            </div>
+          </a>
+
+          <a class="article-card" href="article.html">
+            <span class="article-card__category">Зарплата</span>
+            <h3 class="article-card__title">Як торгуватись про зарплату і не виглядати жадібним</h3>
+            <p class="article-card__excerpt">Переговори про зарплату — навичка, яку можна навчитись. Три прості кроки, щоб обґрунтувати свої очікування.</p>
+            <div class="article-card__footer">
+              <span class="article-card__date">1 квіт. 2024</span>
+              <span class="article-card__read-more">Читати →</span>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- ── Секція 7: Промо-блок ── -->
+      <section class="promo" aria-label="Новини платформи">
+        <div class="promo__inner">
+          <div class="promo__content">
+            <p class="promo__label">Нове на платформі</p>
+            <h2 class="promo__title">AI-підбір кандидатів тепер доступний для всіх роботодавців</h2>
+            <p class="promo__text">Наш AI аналізує профілі кандидатів і показує відсоток відповідності до кожної вакансії. Заощаджуйте час на скринінгу — фокусуйтесь на найкращих.</p>
+          </div>
+          <div class="promo__actions">
+            <a class="btn btn--primary" href="for-employers.html">Спробувати безкоштовно</a>
+            <a class="btn btn--secondary" href="for-employers.html">Дізнатися більше</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Секція 8: Підписка ── -->
+      <section class="subscribe" aria-label="Підписка на вакансії">
+        <div class="subscribe__inner">
+          <h2 class="subscribe__title">Отримуйте вакансії прямо у скриньку</h2>
+          <p class="subscribe__text">Підпишіться — і ми надсилатимемо релевантні вакансії відповідно до вашого профілю та налаштувань пошуку.</p>
+          <form class="subscribe__form" id="subscribe-form">
+            <input class="subscribe__input" type="email" placeholder="Ваш email" required aria-label="Email для підписки" />
+            <button class="subscribe__submit" type="submit">Підписатися</button>
+          </form>
+          <p class="subscribe__note">Без спаму. Відписатись можна будь-коли.</p>
+          <p class="subscribe__success" id="subscribe-success" role="status">Дякуємо! Перевірте пошту для підтвердження.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ── Секція 9: Footer ── -->
+    <footer class="site-footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h3 class="footer__heading">Про WorkHard</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="about.html">Про платформу</a></li>
+            <li><a class="footer__link" href="for-employers.html">Для роботодавців</a></li>
+            <li><a class="footer__link" href="for-candidates.html">Для кандидатів</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Підтримка</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="support.html">Техпідтримка</a></li>
+            <li><a class="footer__link" href="faq.html">Найчастіші питання</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Легально</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="privacy.html">Політика конфіденційності</a></li>
+            <li><a class="footer__link" href="terms.html">Умови користування</a></li>
+            <li><a class="footer__link" href="posting-rules.html">Правила розміщення вакансій</a></li>
+          </ul>
+        </div>
+        <div class="footer__bottom">
+          <a href="index.html" class="footer__logo">Work Hard</a>
+          <p class="footer__copy">&copy; 2024 WorkHard. Усі права захищені.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ── Grid Overlay (dev tool) ── -->
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true">
+      <div class="grid-overlay__inner">
+        <div class="grid-overlay__col"><span class="grid-overlay__num">1</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">2</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">3</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">4</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">5</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">6</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">7</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">8</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">9</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">10</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">11</span></div>
+        <div class="grid-overlay__col"><span class="grid-overlay__num">12</span></div>
+      </div>
+    </div>
+    <button class="grid-toggle" id="grid-toggle" aria-label="Toggle grid overlay" aria-pressed="false" title="Toggle grid (G)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1"  y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="6.25" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+        <rect x="11.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>
+      </svg>
+    </button>
+
+    <!-- ── Filter Drawer ── -->
+    <div class="filter-overlay" id="filter-overlay" aria-hidden="true"></div>
+    <aside class="filter-drawer" id="filter-drawer"
+           aria-label="Фільтри пошуку" aria-hidden="true" hidden>
+
+      <div class="filter-drawer__header">
+        <h2 class="filter-drawer__title">Фільтри</h2>
+        <button class="filter-drawer__close" id="filter-drawer-close" aria-label="Закрити фільтри">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="filter-drawer__body">
+
+        <!-- Швидкі перемикачі -->
+        <div class="filter-drawer__section">
+          <h3 class="filter-drawer__section-title">Швидкі фільтри</h3>
+          <div class="filter-toggles">
+
+            <label class="filter-toggle">
+              <span class="filter-toggle__label">Тільки не переглянуті</span>
+              <input class="filter-toggle__input" type="checkbox" name="unviewed" />
+              <span class="filter-toggle__switch" aria-hidden="true"></span>
+            </label>
+
+            <label class="filter-toggle">
+              <span class="filter-toggle__label">Відгук без резюме</span>
+              <input class="filter-toggle__input" type="checkbox" name="no-cv" />
+              <span class="filter-toggle__switch" aria-hidden="true"></span>
+            </label>
+
+            <label class="filter-toggle">
+              <span class="filter-toggle__label">Військові вакансії</span>
+              <input class="filter-toggle__input" type="checkbox" name="military" />
+              <span class="filter-toggle__switch" aria-hidden="true"></span>
+            </label>
+
+            <label class="filter-toggle">
+              <span class="filter-toggle__label">Для людей з інвалідністю</span>
+              <input class="filter-toggle__input" type="checkbox" name="disability" />
+              <span class="filter-toggle__switch" aria-hidden="true"></span>
+            </label>
+
+            <label class="filter-toggle">
+              <span class="filter-toggle__label">Відкриті до військового досвіду</span>
+              <input class="filter-toggle__input" type="checkbox" name="veteran-friendly" />
+              <span class="filter-toggle__switch" aria-hidden="true"></span>
+            </label>
+
+            <label class="filter-toggle">
+              <span class="filter-toggle__label">Вакансії з бронюванням</span>
+              <input class="filter-toggle__input" type="checkbox" name="reservation" />
+              <span class="filter-toggle__switch" aria-hidden="true"></span>
+            </label>
+
+            <label class="filter-toggle">
+              <span class="filter-toggle__label">Офіс з генератором</span>
+              <input class="filter-toggle__input" type="checkbox" name="generator" />
+              <span class="filter-toggle__switch" aria-hidden="true"></span>
+            </label>
+
+            <label class="filter-toggle">
+              <span class="filter-toggle__label">Офіс з бомбосховищем</span>
+              <input class="filter-toggle__input" type="checkbox" name="shelter" />
+              <span class="filter-toggle__switch" aria-hidden="true"></span>
+            </label>
+
+          </div>
+        </div>
+
+        <!-- Галузь компанії -->
+        <div class="filter-drawer__section">
+          <h3 class="filter-drawer__section-title">Галузь компанії</h3>
+          <div class="filter-checkboxes">
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="it" />
+              <span class="filter-checkbox__name">IT та розробка</span>
+              <span class="filter-checkbox__count">18 420</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="marketing" />
+              <span class="filter-checkbox__name">Маркетинг і реклама</span>
+              <span class="filter-checkbox__count">5 890</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="sales" />
+              <span class="filter-checkbox__name">Продажі та торгівля</span>
+              <span class="filter-checkbox__count">7 340</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="finance" />
+              <span class="filter-checkbox__name">Фінанси та банківська справа</span>
+              <span class="filter-checkbox__count">4 120</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="design" />
+              <span class="filter-checkbox__name">Дизайн та творчі професії</span>
+              <span class="filter-checkbox__count">3 210</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="hr" />
+              <span class="filter-checkbox__name">HR та рекрутинг</span>
+              <span class="filter-checkbox__count">2 670</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="logistics" />
+              <span class="filter-checkbox__name">Транспорт і логістика</span>
+              <span class="filter-checkbox__count">2 440</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="retail" />
+              <span class="filter-checkbox__name">Роздрібна торгівля / FMCG</span>
+              <span class="filter-checkbox__count">6 180</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="legal" />
+              <span class="filter-checkbox__name">Юриспруденція</span>
+              <span class="filter-checkbox__count">1 980</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="education" />
+              <span class="filter-checkbox__name">Освіта та наука</span>
+              <span class="filter-checkbox__count">1 340</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="medicine" />
+              <span class="filter-checkbox__name">Медицина та фармацевтика</span>
+              <span class="filter-checkbox__count">3 760</span>
+            </label>
+
+            <label class="filter-checkbox">
+              <input class="filter-checkbox__input" type="checkbox" name="industry" value="construction" />
+              <span class="filter-checkbox__name">Будівництво та нерухомість</span>
+              <span class="filter-checkbox__count">2 910</span>
+            </label>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="filter-drawer__footer">
+        <button class="btn btn--secondary" id="filter-drawer-reset" type="button">Скинути</button>
+        <button class="btn btn--primary" id="filter-drawer-apply" type="button">Застосувати</button>
+      </div>
+
+    </aside>
+
+    <script src="scripts/components/grid-overlay.js"></script>
+    <script src="scripts/components/header.js"></script>
+    <script src="scripts/components/profile-dropdown.js"></script>
+    <script src="scripts/components/filter-drawer.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

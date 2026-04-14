@@ -1,0 +1,65 @@
+/* ─────────────────────────────────────────────────────────────────
+   COMPONENT — Article / Tip Card
+   ───────────────────────────────────────────────────────────────── */
+
+.article-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--color-border);
+  padding: 24px;
+  transition: border-color 0.15s;
+}
+
+.article-card:hover {
+  border-color: var(--color-black);
+}
+
+.article-card__category {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.article-card__title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.article-card__excerpt {
+  font-size: 15px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.article-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+}
+
+.article-card__date {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.article-card__read-more {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-black);
+  text-decoration: none;
+}
+
+.article-card__read-more:hover {
+  text-decoration: underline;
+}
